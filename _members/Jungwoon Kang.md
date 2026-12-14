@@ -15,5 +15,5 @@ profile:
   #   <p>02-2123-2869</p>
 ---
 
-- **E-mail**: wjddns8799@gmail.com
-- **Research interest**: Generative Model, 3D Vision & Graphics
+- **E-mail**: jw.kang@yonsei.ac.kr
+- **Research interest**: Generative Model, Continual Learning
