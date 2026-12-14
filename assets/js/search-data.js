@@ -391,19 +391,14 @@ ninja.data = [{
       },
     },{id: "members-haechan-shin",
           title: 'Haechan Shin',
-          description: "MS/Ph.D 2026-Now",
+          description: "MS 2026-Now",
           section: "Members",handler: () => {
               window.location.href = "/members/Haechan_Shin/";
             },},{id: "members-hankyeol-lee",
           title: 'Hankyeol Lee',
-          description: "MS 2025-Now",
+          description: "MS 2025-2026",
           section: "Members",handler: () => {
               window.location.href = "/members/Hankyeol_Lee/";
-            },},{id: "members-hansung-jeong",
-          title: 'Hansung Jeong',
-          description: "Intern 2025-Now",
-          section: "Members",handler: () => {
-              window.location.href = "/members/Hansung_Jeong/";
             },},{id: "members-hyeonjeong-kim",
           title: 'Hyeonjeong Kim',
           description: "MS 2025-Now",
@@ -426,7 +421,7 @@ ninja.data = [{
               window.location.href = "/members/Jaehoon_Kim/";
             },},{id: "members-jinseong-kim",
           title: 'Jinseong Kim',
-          description: "MS/Ph.D Sep 2025-Now",
+          description: "MS Sep 2025-Now",
           section: "Members",handler: () => {
               window.location.href = "/members/Jinseon_Kim/";
             },},{id: "members-jongyoo-kim",
@@ -436,17 +431,17 @@ ninja.data = [{
               window.location.href = "/members/Jongyoo_Kim/";
             },},{id: "members-jungwoon-kang",
           title: 'Jungwoon Kang',
-          description: "MS/Ph.D Sep 2025-Now",
+          description: "MS Sep 2025-Now",
           section: "Members",handler: () => {
               window.location.href = "/members/Jungwoon%20Kang/";
             },},{id: "members-semin-kim",
           title: 'Semin Kim',
-          description: "MS Sep 2025-Now",
+          description: "MS Sep 2025-2026",
           section: "Members",handler: () => {
               window.location.href = "/members/Semin_Kim/";
             },},{id: "members-seongdo-kim",
           title: 'Seongdo Kim',
-          description: "MS/Ph.D 2026-Now",
+          description: "MS 2026-Now",
           section: "Members",handler: () => {
               window.location.href = "/members/Seongdo_Kim/";
             },},{id: "members-wooyeol-baek",
@@ -456,7 +451,7 @@ ninja.data = [{
               window.location.href = "/members/Wooyeol_Baek/";
             },},{id: "members-yiwon-yu",
           title: 'Yiwon Yu',
-          description: "MS/Ph.D 2026-Now",
+          description: "MS 2026-Now",
           section: "Members",handler: () => {
               window.location.href = "/members/Yiwon_Yu/";
             },},{id: "news-mmai-lab-homepage-is-now-live",
@@ -482,7 +477,10 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/2_hire/";
-            },},{id: "projects-project-1",
+            },},{id: "news-our-paper-preserve-what-is-seen-complete-what-is-not-completion-aware-output-space-adaptation-for-image-to-panorama-generation-was-accepted-at-acm-siggraph-cvmp-2026",
+          title: 'Our paper “Preserve What Is Seen, Complete What Is Not: Completion-Aware Output-Space Adaptation...',
+          description: "",
+          section: "News",},{id: "projects-project-1",
           title: 'project 1',
           description: "with background image",
           section: "Projects",handler: () => {
