@@ -1,9 +1,9 @@
 ---
 layout: member_profile
 title: Jinseong Kim
-description: MS/Ph.D Sep 2025-Now
-img: assets/img/members/profile_jskim.png # assets/img/members/profile_jykim.jpg
-importance: 4
+description: MS Sep 2025-Now
+img: assets/img/members/profile_jskim.jpg # assets/img/members/profile_jykim.jpg
+importance: 6
 category: Graduate Students
 related_publications: false
 
@@ -16,4 +16,4 @@ profile:
 ---
 
 - **E-mail**: kjs007549@yonsei.ac.kr
-- **Research interset**: Flow matching, Diffusion models, Optimal Transport
+- **Research interest**: Flow Matching, VLA, Embodiment Generalization

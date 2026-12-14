@@ -16,4 +16,4 @@ profile:
 ---
 
 - **E-mail**: dbice@yonsei.ac.kr
-- **Research interset**: 3D Vision & Graphics, Multi-Modal Learning
+- **Research interest**: 3D Reconstruction and tracking, SLAM, Autonomous Driving

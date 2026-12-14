@@ -1,9 +1,9 @@
 ---
 layout: member_profile
 title: Seongdo Kim
-description: MS/Ph.D 2026-Now
+description: MS 2026-Now
 img: assets/img/members/profile_sdkim.jpg # assets/img/members/profile_jykim.jpg
-importance: 5
+importance: 7
 category: Graduate Students
 related_publications: false
 
@@ -16,4 +16,4 @@ profile:
 ---
 
 - **E-mail**: sdokim07@yonsei.ac.kr
-- **Research interset**: Flow matching, Diffusion models, Watermarking
+- **Research interest**: Generative Model, VLA, Reinforcement Learning

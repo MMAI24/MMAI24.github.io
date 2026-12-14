@@ -1,9 +1,9 @@
 ---
 layout: member_profile
 title: Haechan Shin
-description: MS/Ph.D 2026-Now
+description: MS 2026-Now
 img: assets/img/members/profile_hcshin.jpg # assets/img/members/profile_jykim.jpg
-importance: 7
+importance: 8
 category: Graduate Students
 related_publications: false
 
@@ -15,5 +15,5 @@ profile:
   #   <p>02-2123-2869</p>
 ---
 
-- **E-mail**: hc_vir@yonsei.ac.kr
-- **Research interset**: Diffusion Model, Mechanistic interpretability
+- **E-mail**: haechanshin@yonsei.ac.kr
+- **Research interest**: Weight Space Learning, Generative Modeling

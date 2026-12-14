@@ -3,7 +3,7 @@ layout: member_profile
 title: Hyungyum Jang
 description: MS 2026-Now
 img: assets/img/members/profile_hyjang.jpg # assets/img/members/profile_jykim.jpg
-importance: 12
+importance: 10
 category: Graduate Students
 related_publications: false
 
@@ -16,4 +16,4 @@ profile:
 ---
 
 - **E-mail**:
-- **Research interset**: Generative Model, 3D Vision & Graphics
+- **Research interest**: Generative Model, 3D Vision & Graphics

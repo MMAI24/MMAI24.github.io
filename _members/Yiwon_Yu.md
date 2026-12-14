@@ -1,9 +1,9 @@
 ---
 layout: member_profile
 title: Yiwon Yu
-description: MS/Ph.D 2026-Now
+description: MS 2026-Now
 img: assets/img/members/profile_ywyu.jpg # assets/img/members/profile_jykim.jpg
-importance: 8
+importance: 9
 category: Graduate Students
 related_publications: false
 
@@ -16,4 +16,4 @@ profile:
 ---
 
 - **E-mail**: raffin@yonsei.ac.kr
-- **Research interset**: Generative Model, 3D Vision & Graphics
+- **Research interest**: Generative Models, Trustworthy AI, Optimization & Control

@@ -3,7 +3,7 @@ layout: member_profile
 title: Wooyeol Baek
 description: MS/Ph.D 2026-Now
 img: assets/img/members/profile_wybaek.jpg # assets/img/members/profile_jykim.jpg
-importance: 6
+importance: 3
 category: Graduate Students
 related_publications: false
 
@@ -16,4 +16,4 @@ profile:
 ---
 
 - **E-mail**: wooyeol.baek@yonsei.ac.kr
-- **Research interset**: Flow matching, Diffusion models
+- **Research interest**: Flow matching, Diffusion models

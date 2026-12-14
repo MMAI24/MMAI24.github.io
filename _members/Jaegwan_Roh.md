@@ -16,4 +16,4 @@ profile:
 ---
 
 - **E-mail**: rjg0409@yonsei.ac.kr
-- **Research interset**: Multi-modal Generative Model, 3D Vision & Graphics
+- **Research interest**: Generative Model, VLA, Reinforcement Learning

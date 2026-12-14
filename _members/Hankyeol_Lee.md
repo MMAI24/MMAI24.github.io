@@ -1,10 +1,10 @@
 ---
 layout: member_profile
 title: Hankyeol Lee
-description: MS 2025-Now
+description: MS 2025-2026
 img: assets/img/members/profile_hklee.jpg # assets/img/members/profile_jykim.jpg
-importance: 9
-category: Graduate Students
+importance: 1
+category: Alumni
 related_publications: false
 
 profile:
@@ -16,4 +16,5 @@ profile:
 ---
 
 - **E-mail**: guts4@yonsei.ac.kr
-- **Research interset**: Generative Model, 3D Vision & Graphics
+- **Research interest**: 3D Computer Vision, VLA model, Generative model
+- **Internship**: Naver Labs
