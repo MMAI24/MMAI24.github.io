@@ -1,7 +1,8 @@
 ---
 layout: member_profile
 title: Hyungyum Jang
-description: MS 2026-Now
+description: MS Mar 2026-Now
+interests: Generative Model, 3D Vision & Graphics
 img: assets/img/members/profile_hyjang.jpg # assets/img/members/profile_jykim.jpg
 importance: 10
 category: Graduate Students

@@ -1,7 +1,8 @@
 ---
 layout: member_profile
 title: Wooyeol Baek
-description: MS/Ph.D 2026-Now
+description: MS/Ph.D Mar 2026-Now
+interests: Flow matching, Diffusion models
 img: assets/img/members/profile_wybaek.jpg # assets/img/members/profile_jykim.jpg
 importance: 3
 category: Graduate Students

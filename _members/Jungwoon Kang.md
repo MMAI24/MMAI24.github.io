@@ -2,6 +2,7 @@
 layout: member_profile
 title: Jungwoon Kang
 description: MS Sep 2025-Now
+interests: Generative Model, Continual Learning
 img: assets/img/members/profile_jykang.jpg # assets/img/members/profile_jykim.jpg
 importance: 5
 category: Graduate Students

@@ -1,0 +1,391 @@
+// Members page tabs, PI feature card, uniform student cards, and Alumni list
+
+.members {
+  margin-top: 0.5rem;
+
+  // Category tab bar
+  .member-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding-bottom: 1rem;
+    margin-bottom: 1.75rem;
+    border-bottom: 1px solid var(--global-divider-color);
+  }
+
+  .member-tab-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.5rem 1rem;
+    font-size: 0.92rem;
+    font-weight: 500;
+    line-height: 1.2;
+    color: var(--global-text-color-light);
+    background-color: transparent;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 999px;
+    cursor: pointer;
+    transition: all 0.18s ease;
+
+    &:hover {
+      color: var(--global-theme-color);
+      border-color: var(--global-theme-color);
+    }
+
+    &:focus {
+      outline: none;
+      box-shadow: 0 0 0 2px rgba(128, 128, 128, 0.25);
+    }
+
+    &.active {
+      color: #ffffff;
+      background-color: var(--global-theme-color);
+      border-color: var(--global-theme-color);
+
+      .member-tab-count {
+        color: #ffffff;
+        background-color: rgba(255, 255, 255, 0.22);
+      }
+    }
+  }
+
+  .member-tab-count {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 1.3rem;
+    height: 1.3rem;
+    padding: 0 0.35rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--global-text-color-light);
+    background-color: var(--global-divider-color);
+    border-radius: 999px;
+  }
+
+  // Tab panels
+  .member-tab-panel {
+    display: none;
+
+    &.active {
+      display: block;
+      animation: memberFadeIn 0.2s ease-out;
+    }
+  }
+
+  // Shared degree badges
+  .degree-badge {
+    display: inline-block;
+    padding: 0.18rem 0.55rem;
+    font-size: 0.74rem;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    border-radius: 999px;
+    line-height: 1.3;
+    white-space: nowrap;
+  }
+
+  .degree-pi {
+    color: var(--global-theme-color);
+    border: 1px solid var(--global-theme-color);
+    background-color: transparent;
+  }
+
+  .degree-phd {
+    color: #ffffff;
+    background-color: var(--global-theme-color);
+  }
+
+  .degree-ms {
+    color: var(--global-text-color);
+    background-color: var(--global-divider-color);
+  }
+
+  // PI horizontal feature card
+  .pi-card {
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    gap: 2rem;
+    padding: 1.75rem;
+    background-color: var(--global-card-bg-color);
+    border: 1px solid var(--global-divider-color);
+    border-radius: 14px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.04);
+
+    @media (max-width: 767px) {
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+      padding: 1.25rem;
+    }
+  }
+
+  .pi-photo-col {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+
+    @media (max-width: 767px) {
+      max-width: 240px;
+      margin: 0 auto;
+      width: 100%;
+    }
+  }
+
+  .pi-photo-wrap {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    overflow: hidden;
+    border-radius: 10px;
+    background-color: var(--global-divider-color);
+
+    figure,
+    picture {
+      display: block;
+      width: 100%;
+      height: 100%;
+      margin: 0;
+    }
+
+    img.pi-photo {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+    }
+  }
+
+  .pi-meta {
+    font-size: 0.85rem;
+    color: var(--global-text-color-light);
+    line-height: 1.5;
+
+    p {
+      margin-bottom: 0.25rem;
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+  }
+
+  .pi-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.65rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid var(--global-divider-color);
+  }
+
+  .pi-name {
+    margin: 0;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--global-text-color);
+  }
+
+  .pi-bio {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: var(--global-text-color);
+
+    ul {
+      padding-left: 1.15rem;
+      margin-bottom: 0;
+    }
+
+    li {
+      margin-bottom: 0.5rem;
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+  }
+
+  // Graduate student cards
+  .member-card-link {
+    display: block;
+    height: 100%;
+    text-decoration: none;
+    color: inherit;
+
+    &:hover {
+      text-decoration: none;
+
+      .member-card {
+        transform: translateY(-4px);
+        border-color: var(--global-theme-color);
+        box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+      }
+
+      .member-card-name {
+        color: var(--global-theme-color);
+      }
+
+      .member-photo {
+        transform: scale(1.03);
+      }
+    }
+  }
+
+  .member-card {
+    background-color: var(--global-card-bg-color);
+    border: 1px solid var(--global-divider-color);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  }
+
+  .member-photo-wrap {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    overflow: hidden;
+    background-color: var(--global-divider-color);
+
+    figure,
+    picture {
+      display: block;
+      width: 100%;
+      height: 100%;
+      margin: 0;
+    }
+
+    img.member-photo {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+  }
+
+  .member-card-body {
+    padding: 1rem 1.1rem 1.15rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+  }
+
+  .member-card-name {
+    margin: 0;
+    font-size: 1.08rem;
+    font-weight: 700;
+    color: var(--global-text-color);
+    transition: color 0.18s ease;
+  }
+
+  .member-card-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem;
+  }
+
+  .member-period {
+    font-size: 0.8rem;
+    color: var(--global-text-color-light);
+  }
+
+  .member-interests {
+    margin: 0.2rem 0 0;
+    font-size: 0.83rem;
+    line-height: 1.45;
+    color: var(--global-text-color-light);
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  // Alumni list
+  .alumni-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+  }
+
+  .alumni-item {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.55rem 0.85rem;
+    padding: 0.95rem 1.2rem;
+    background-color: var(--global-card-bg-color);
+    border: 1px solid var(--global-divider-color);
+    border-radius: 10px;
+    transition: border-color 0.18s ease;
+
+    &:hover {
+      border-color: var(--global-theme-color);
+    }
+  }
+
+  .alumni-name {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--global-text-color);
+    text-decoration: none;
+
+    &:hover {
+      color: var(--global-theme-color);
+      text-decoration: none;
+    }
+  }
+
+  .alumni-degree {
+    display: inline-block;
+    padding: 0.15rem 0.55rem;
+    font-size: 0.78rem;
+    font-weight: 500;
+    color: var(--global-text-color);
+    background-color: var(--global-divider-color);
+    border-radius: 999px;
+  }
+
+  .alumni-info {
+    font-size: 0.9rem;
+    color: var(--global-text-color-light);
+  }
+
+  // Empty state (e.g. Undergraduate Interns)
+  .members-empty {
+    padding: 3rem 1.5rem;
+    text-align: center;
+    border: 1.5px dashed var(--global-divider-color);
+    border-radius: 12px;
+    background-color: var(--global-card-bg-color);
+
+    .members-empty-title {
+      margin: 0 0 0.4rem;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--global-text-color);
+    }
+
+    .members-empty-sub {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--global-text-color-light);
+    }
+  }
+}
+
+@keyframes memberFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

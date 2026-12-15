@@ -1,35 +1,44 @@
+{% assign desc = project.description | strip %}
+{% assign degree_label = "" %}
+{% assign degree_class = "" %}
+{% assign period_text = desc %}
+{% if desc contains 'MS/Ph.D' %}
+  {% assign degree_label = 'MS/Ph.D.' %}
+  {% assign degree_class = 'degree-phd' %}
+  {% assign period_text = desc | remove_first: 'MS/Ph.D' | strip %}
+{% elsif desc contains 'MS ' %}
+  {% assign degree_label = 'M.S.' %}
+  {% assign degree_class = 'degree-ms' %}
+  {% assign period_text = desc | remove_first: 'MS ' | strip %}
+{% endif %}
+
 <div class="col mb-4">
-  <a href="{% if project.redirect %}{{ project.redirect }}{% else %}{{ project.url | relative_url }}{% endif %}">
-    <div class="card h-100 hoverable">
+  <a class="member-card-link" href="{% if project.redirect %}{{ project.redirect }}{% else %}{{ project.url | relative_url }}{% endif %}">
+    <div class="card h-100 member-card">
       {% if project.img %}
-        {%
-          include figure.liquid
-          loading="eager"
-          path=project.img
-          sizes = "250px"
-          alt="project thumbnail"
-          class="card-img-top"
-          cache_bust=true
-        %}
-      {% endif %}
-      <div class="card-body">
-        <h5 class="card-title">{{ project.title }}</h5>
-        <p class="card-text">{{ project.description }}</p>
-        <div class="row ml-1 mr-1 p-0">
-          {% if project.github %}
-            <div class="github-icon">
-              <div class="icon" data-toggle="tooltip" title="Code Repository">
-                <a href="{{ project.github }}"><i class="fa-brands fa-github gh-icon"></i></a>
-              </div>
-              {% if project.github_stars %}
-                <span class="stars" data-toggle="tooltip" title="GitHub Stars">
-                  <i class="fa-solid fa-star"></i>
-                  <span id="{{ project.github_stars }}-stars"></span>
-                </span>
-              {% endif %}
-            </div>
-          {% endif %}
+        <div class="member-photo-wrap">
+          {%
+            include figure.liquid
+            loading="eager"
+            path=project.img
+            sizes="(min-width: 992px) 280px, (min-width: 576px) 45vw, 90vw"
+            alt=project.title
+            class="member-photo"
+            cache_bust=true
+          %}
         </div>
+      {% endif %}
+      <div class="card-body member-card-body">
+        <h5 class="card-title member-card-name">{{ project.title }}</h5>
+        <div class="member-card-meta">
+          {% if degree_label != "" %}
+            <span class="degree-badge {{ degree_class }}">{{ degree_label }}</span>
+          {% endif %}
+          <span class="member-period">{{ period_text | replace: '-', ' – ' }}</span>
+        </div>
+        {% if project.interests %}
+          <p class="member-interests">{{ project.interests }}</p>
+        {% endif %}
       </div>
     </div>
   </a>

@@ -1,7 +1,8 @@
 ---
 layout: member_profile
 title: Jaegwan Roh
-description: MS/Ph.D 2025-Now
+description: MS/Ph.D Mar 2025-Now
+interests: Generative Model, VLA, Reinforcement Learning
 img: assets/img/members/profile_jgroh.jpg # assets/img/members/profile_jykim.jpg
 importance: 2
 category: Graduate Students

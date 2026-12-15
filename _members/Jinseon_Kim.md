@@ -2,6 +2,7 @@
 layout: member_profile
 title: Jinseong Kim
 description: MS Sep 2025-Now
+interests: Flow Matching, VLA, Embodiment Generalization
 img: assets/img/members/profile_jskim.jpg # assets/img/members/profile_jykim.jpg
 importance: 6
 category: Graduate Students

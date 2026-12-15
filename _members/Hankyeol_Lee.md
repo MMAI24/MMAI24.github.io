@@ -1,7 +1,7 @@
 ---
 layout: member_profile
 title: Hankyeol Lee
-description: M.S. (2025–2026)
+description: M.S. (Mar 2025–Feb 2026)
 alumni_info: Intern at Naver Labs (Mar–Sep 2026)
 importance: 1
 category: Alumni

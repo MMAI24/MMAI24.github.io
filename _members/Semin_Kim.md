@@ -1,7 +1,7 @@
 ---
 layout: member_profile
 title: Semin Kim
-description: M.S. (Sep 2025–2026)
+description: M.S. (Sep 2025–Feb 2026)
 alumni_info: Intern at University of Tübingen (Jun–Sep 2026)
 importance: 2
 category: Alumni

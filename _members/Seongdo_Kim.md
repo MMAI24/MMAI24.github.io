@@ -1,7 +1,8 @@
 ---
 layout: member_profile
 title: Seongdo Kim
-description: MS 2026-Now
+description: MS Mar 2026-Now
+interests: Generative Model, VLA, Reinforcement Learning
 img: assets/img/members/profile_sdkim.jpg # assets/img/members/profile_jykim.jpg
 importance: 7
 category: Graduate Students

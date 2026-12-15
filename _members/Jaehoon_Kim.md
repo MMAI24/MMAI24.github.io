@@ -2,6 +2,7 @@
 layout: member_profile
 title: Jaehun Kim
 description: MS/Ph.D Sep 2024-Now
+interests: 3D Reconstruction and tracking, SLAM, Autonomous Driving
 img: assets/img/members/profile_jhkim.jpg # assets/img/members/profile_jykim.jpg
 importance: 1
 category: Graduate Students

@@ -1,7 +1,8 @@
 ---
 layout: member_profile
 title: Yiwon Yu
-description: MS 2026-Now
+description: MS Mar 2026-Now
+interests: Generative Models, Trustworthy AI, Optimization & Control
 img: assets/img/members/profile_ywyu.jpg # assets/img/members/profile_jykim.jpg
 importance: 9
 category: Graduate Students

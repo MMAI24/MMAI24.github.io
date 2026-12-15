@@ -1,7 +1,8 @@
 ---
 layout: member_profile
 title: Haechan Shin
-description: MS 2026-Now
+description: MS Mar 2026-Now
+interests: Weight Space Learning, Generative Modeling
 img: assets/img/members/profile_hcshin.jpg # assets/img/members/profile_jykim.jpg
 importance: 8
 category: Graduate Students
