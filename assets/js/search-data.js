@@ -396,7 +396,7 @@ ninja.data = [{
               window.location.href = "/members/Haechan_Shin/";
             },},{id: "members-hankyeol-lee",
           title: 'Hankyeol Lee',
-          description: "MS 2025-2026",
+          description: "M.S. (2025–2026)",
           section: "Members",handler: () => {
               window.location.href = "/members/Hankyeol_Lee/";
             },},{id: "members-hyeonjeong-kim",
@@ -436,7 +436,7 @@ ninja.data = [{
               window.location.href = "/members/Jungwoon%20Kang/";
             },},{id: "members-semin-kim",
           title: 'Semin Kim',
-          description: "MS Sep 2025-2026",
+          description: "M.S. (Sep 2025–2026)",
           section: "Members",handler: () => {
               window.location.href = "/members/Semin_Kim/";
             },},{id: "members-seongdo-kim",
