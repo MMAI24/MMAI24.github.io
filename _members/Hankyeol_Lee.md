@@ -1,8 +1,8 @@
 ---
 layout: member_profile
 title: Hankyeol Lee
-description: MS 2025-2026
-img: assets/img/members/profile_hklee.jpg # assets/img/members/profile_jykim.jpg
+description: M.S. (2025–2026)
+alumni_info: Intern at Naver Labs (Mar–Sep 2026)
 importance: 1
 category: Alumni
 related_publications: false
@@ -17,4 +17,4 @@ profile:
 
 - **E-mail**: guts4@yonsei.ac.kr
 - **Research interest**: 3D Computer Vision, VLA model, Generative model
-- **Internship**: Naver Labs
+- **Internship**: Naver Labs (Mar–Sep 2026)

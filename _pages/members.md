@@ -20,7 +20,17 @@ horizontal: false
   {% assign categorized_projects = site.members | where: "category", category %}
   {% assign sorted_projects = categorized_projects | sort: "importance" %}
   <!-- Generate cards for each project -->
-  {% if page.horizontal %}
+  {% if category == 'Alumni' %}
+  <ul class="alumni-list">
+    {% for project in sorted_projects %}
+      <li>
+        <a href="{% if project.redirect %}{{ project.redirect }}{% else %}{{ project.url | relative_url }}{% endif %}"><strong>{{ project.title }}</strong></a>
+        {%- if project.description %} — {{ project.description }}{% endif -%}
+        {%- if project.alumni_info %} · {{ project.alumni_info }}{% endif -%}
+      </li>
+    {% endfor %}
+  </ul>
+  {% elsif page.horizontal %}
   <div class="container">
     <div class="row row-cols-1 row-cols-md-2">
     {% for project in sorted_projects %}
