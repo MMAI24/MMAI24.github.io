@@ -23,14 +23,35 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/publications/";
           },
-        },{id: "nav-members",
-          title: "members",
-          description: "",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/members/";
-          },
-        },{id: "nav-contact",
+        },{id: "dropdown-pi",
+              title: "PI",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "";
+              },
+            },{id: "dropdown-graduate-students",
+              title: "Graduate Students",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "";
+              },
+            },{id: "dropdown-undergraduate-interns",
+              title: "Undergraduate Interns",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "";
+              },
+            },{id: "dropdown-alumni",
+              title: "Alumni",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "";
+              },
+            },{id: "nav-contact",
           title: "contact",
           description: "",
           section: "Navigation",
@@ -391,27 +412,27 @@ ninja.data = [{
       },
     },{id: "members-haechan-shin",
           title: 'Haechan Shin',
-          description: "MS 2026-Now",
+          description: "MS Mar 2026-Now",
           section: "Members",handler: () => {
               window.location.href = "/members/Haechan_Shin/";
             },},{id: "members-hankyeol-lee",
           title: 'Hankyeol Lee',
-          description: "M.S. (2025–2026)",
+          description: "M.S. (Mar 2025–Feb 2026)",
           section: "Members",handler: () => {
               window.location.href = "/members/Hankyeol_Lee/";
             },},{id: "members-hyeonjeong-kim",
           title: 'Hyeonjeong Kim',
-          description: "MS 2025-Now",
+          description: "MS Mar 2025-Now",
           section: "Members",handler: () => {
               window.location.href = "/members/Hyeonjeong_Kim/";
             },},{id: "members-hyungyum-jang",
           title: 'Hyungyum Jang',
-          description: "MS 2026-Now",
+          description: "MS Mar 2026-Now",
           section: "Members",handler: () => {
               window.location.href = "/members/Hyungyum_Jang/";
             },},{id: "members-jaegwan-roh",
           title: 'Jaegwan Roh',
-          description: "MS/Ph.D 2025-Now",
+          description: "MS/Ph.D Mar 2025-Now",
           section: "Members",handler: () => {
               window.location.href = "/members/Jaegwan_Roh/";
             },},{id: "members-jaehun-kim",
@@ -436,22 +457,22 @@ ninja.data = [{
               window.location.href = "/members/Jungwoon%20Kang/";
             },},{id: "members-semin-kim",
           title: 'Semin Kim',
-          description: "M.S. (Sep 2025–2026)",
+          description: "M.S. (Sep 2025–Feb 2026)",
           section: "Members",handler: () => {
               window.location.href = "/members/Semin_Kim/";
             },},{id: "members-seongdo-kim",
           title: 'Seongdo Kim',
-          description: "MS 2026-Now",
+          description: "MS Mar 2026-Now",
           section: "Members",handler: () => {
               window.location.href = "/members/Seongdo_Kim/";
             },},{id: "members-wooyeol-baek",
           title: 'Wooyeol Baek',
-          description: "MS/Ph.D 2026-Now",
+          description: "MS/Ph.D Mar 2026-Now",
           section: "Members",handler: () => {
               window.location.href = "/members/Wooyeol_Baek/";
             },},{id: "members-yiwon-yu",
           title: 'Yiwon Yu',
-          description: "MS 2026-Now",
+          description: "MS Mar 2026-Now",
           section: "Members",handler: () => {
               window.location.href = "/members/Yiwon_Yu/";
             },},{id: "news-mmai-lab-homepage-is-now-live",
