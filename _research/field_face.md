@@ -2,7 +2,7 @@
 layout: page
 title: 2D/3D Face Vision & Graphics
 description: 3D face shape & texture reconstruction, face alignment, face recognition
-img: /assets/img/face2.jpg
+img: /assets/img/research/area_face.png
 importance: 6
 category: earlier work
 related_publications: true

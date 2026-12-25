@@ -2,7 +2,7 @@
 layout: page
 title: High Fidelity Avatar
 description: Generating high-fidelity 3D avatars from 2D images.
-img: /assets/research/image/avatar.png
+img: /assets/img/research/area_avatar.png
 importance: 8
 category: earlier work
 related_publications: false
