@@ -32,3 +32,28 @@ html[data-theme="dark"] {
 .navbar-brand.symbol svg {
   vertical-align: middle;
 }
+
+// al_folio_cv expects Bootstrap's list styles, which v1 no longer loads, and the
+// theme script turns its date tables into bordered `.table` elements.
+.cv {
+  .list-group {
+    list-style: none;
+    padding-left: 0;
+  }
+
+  .list-group-item {
+    padding: 0.75rem 1.25rem;
+  }
+
+  table.table-cv {
+    margin-bottom: 0;
+
+    td {
+      border: 0;
+    }
+
+    tr:hover {
+      background-color: transparent;
+    }
+  }
+}
