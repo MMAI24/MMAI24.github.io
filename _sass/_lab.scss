@@ -2,16 +2,22 @@
 // Everything else follows the standard al-folio style.
 
 :root {
-  --global-theme-color: #4787b5;
-  --global-hover-color: #4787b5;
+  --global-theme-color: #0e7c86;
+  --global-hover-color: #2b3f63;
+  --lab-venue-conference: #0e7c86;
+  --lab-venue-journal: #2b3f63;
+  --lab-venue-preprint: #66717f;
   --lab-logo-ink: #111c2e;
   --lab-logo-accent: #0e7c86;
   --lab-logo-tint: #7ab7bc;
 }
 
 html[data-theme="dark"] {
-  --global-theme-color: #2698ba;
-  --global-hover-color: #2698ba;
+  --global-theme-color: #4db9bf;
+  --global-hover-color: #a9bbdb;
+  --lab-venue-conference: #4db9bf;
+  --lab-venue-journal: #a9bbdb;
+  --lab-venue-preprint: #98a2ae;
   --lab-logo-ink: #edf2f5;
   --lab-logo-accent: #4db9bf;
   --lab-logo-tint: #377275;
@@ -27,6 +33,11 @@ html[data-theme="dark"] {
 
 .lab-logo-tint {
   fill: var(--lab-logo-tint);
+}
+
+// The theme sets a text color on every div, which overrides the badge's own color.
+.publications .abbr abbr > div {
+  color: inherit;
 }
 
 .navbar-brand.symbol svg {
