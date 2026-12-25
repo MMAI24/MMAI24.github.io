@@ -8,10 +8,8 @@ category: earlier work
 related_publications: true
 ---
 
-Research in generative models has earned a significant attention following the remarkable success of models like ChatGPT and image generation services. Recently, PI has been engaged in developing diffusion model-based text-to-image inpainting algorithms for <a href='https://designer.microsoft.com/'>Microsoft Designer</a>.
-Moreover, PI has substantial experience with traditional generative models such as variational autoencoders (VAEs), GANs (Generative Adversarial Networks), and their variants within projects focused on face and human image synthesis.
-We will research across generating various modalities (image, 3D, motions, and so on) and applications.
-
+Research in generative models has earned significant attention following the remarkable success of models like ChatGPT and image generation services. At Microsoft Research Asia, the PI developed diffusion model-based text-to-image inpainting algorithms for <a href='https://designer.microsoft.com/'>Microsoft Designer</a>.
+Moreover, PI has substantial experience with traditional generative models such as variational autoencoders (VAEs), generative adversarial networks (GANs), and their variants within projects focused on face and human image synthesis.
 <div align="center">
     <div class="row">
         <div class="col-sm mt-3 mt-md-0">
@@ -29,7 +27,7 @@ We will research across generating various modalities (image, 3D, motions, and s
     </div>
 </div>
 <div class="caption">
-    Overview of identity preserving inpainting.
+    Overview of identity-preserving inpainting.
 </div>
 
 <div class="row">
@@ -38,7 +36,7 @@ We will research across generating various modalities (image, 3D, motions, and s
     </div>
 </div>
 <div class="caption">
-    Example results of identity preserving inpainting.
+    Example results of identity-preserving inpainting.
 </div>
 
 <div class="row">

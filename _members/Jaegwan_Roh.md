@@ -1,8 +1,8 @@
 ---
 layout: member_profile
 title: Jaegwan Roh
-description: MS/Ph.D Mar 2025-Now
-interests: Generative Model, VLA, Reinforcement Learning
+description: M.S./Ph.D. (Mar 2025–Now)
+interests: Generative Models, VLA, Reinforcement Learning
 img: assets/img/members/profile_jgroh.jpg # assets/img/members/profile_jykim.jpg
 importance: 2
 category: Graduate Students
@@ -17,4 +17,4 @@ profile:
 ---
 
 - **E-mail**: rjg0409@yonsei.ac.kr
-- **Research interest**: Generative Model, VLA, Reinforcement Learning
+- **Research interest**: Generative Models, VLA, Reinforcement Learning

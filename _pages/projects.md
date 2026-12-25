@@ -4,6 +4,7 @@ title: projects
 permalink: /projects/
 # description: A growing collection of your cool projects.
 nav: false
+published: false # unused theme sample page
 nav_order: 3
 display_categories: [work, fun]
 horizontal: false

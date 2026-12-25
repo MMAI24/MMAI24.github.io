@@ -1,8 +1,8 @@
 ---
 layout: member_profile
 title: Seongdo Kim
-description: MS Mar 2026-Now
-interests: Generative Model, VLA, Reinforcement Learning
+description: M.S. (Mar 2026–Now)
+interests: Generative Models, VLA, Reinforcement Learning
 img: assets/img/members/profile_sdkim.jpg # assets/img/members/profile_jykim.jpg
 importance: 7
 category: Graduate Students
@@ -17,4 +17,4 @@ profile:
 ---
 
 - **E-mail**: sdokim07@yonsei.ac.kr
-- **Research interest**: Generative Model, VLA, Reinforcement Learning
+- **Research interest**: Generative Models, VLA, Reinforcement Learning

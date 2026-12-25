@@ -1,8 +1,8 @@
 ---
 layout: member_profile
 title: Jungwoon Kang
-description: MS Sep 2025-Now
-interests: Generative Model, Continual Learning
+description: M.S. (Sep 2025–Now)
+interests: Generative Models, Continual Learning
 img: assets/img/members/profile_jykang.jpg # assets/img/members/profile_jykim.jpg
 importance: 5
 category: Graduate Students
@@ -17,4 +17,4 @@ profile:
 ---
 
 - **E-mail**: jw.kang@yonsei.ac.kr
-- **Research interest**: Generative Model, Continual Learning
+- **Research interest**: Generative Models, Continual Learning
