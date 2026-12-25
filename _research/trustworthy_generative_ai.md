@@ -12,10 +12,10 @@ Generative models can now produce images and videos that are hard to tell from r
 
 ## Research topics
 
-**Watermarking.** Embedding an invisible signal in generated content so that its origin can be verified, even after common edits such as compression, resizing, or cropping.
+**Watermarking.** Embedding an invisible signal in an image so that its origin can be verified. We are interested in watermarks that carry a readable identifier, which can link an image to a record of where it came from, and that remain readable after common edits.
 
-**Concept erasure.** Removing specific concepts, such as harmful content, a protected style, or a person's likeness, from a trained generative model while preserving the rest of its abilities.
+**AI-generated content (AIGC) detection.** Telling generated images from real ones. New generators appear constantly, so we focus on detectors that keep working on generators, image sources, and resolutions they did not see during training.
 
-**AI-generated content (AIGC) detection.** Distinguishing generated images and videos from real ones, including those made by models not seen during training.
+**Concept erasure.** Removing specific concepts, such as harmful content, a protected style, or a person's likeness, from a trained generative model while preserving the rest of its abilities. This is an active project in our lab.
 
 **Copyright-risk analysis.** Comparing generated video with source material to support the review of copyright risk {% cite baekTrainingFreeIdentityCentered2026 %}.
