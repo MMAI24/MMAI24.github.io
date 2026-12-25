@@ -1,10 +1,15 @@
 ---
 layout: default
 ---
-<div class="post">
+<div class="post member-profile">
   <header class="post-header">
-    <h1 class="post-title">{{ page.title }}</h1>
-    <p class="post-description">{{ page.description }}</p>
+    <h1 class="post-title">
+      <span class="font-weight-bold">{{ page.title }}</span>
+      <h6 class="md-4">
+        {{ page.description }}
+      </h6>
+    </h1>
+    <p class="desc">{{ page.subtitle }}</p>
   </header>
 
   <article>
