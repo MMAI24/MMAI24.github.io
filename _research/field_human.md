@@ -8,7 +8,7 @@ category: earlier work
 related_publications: false
 ---
 
-Creating high-fidelity human avatars is an important topic for metaverse, AR, and VR applications. It requires robust algorithms, including 3D human body and pose reconstruction, generation, and realistic rendering. While at Microsoft Research Asia, the PI contributed to multiple projects focused on these topics {% cite gaoMPSNeRFGeneralizable3D2022a %}, {% cite kimMNETMusicDrivenPluralistic2023 %}, {% cite kimImplementationOmnidirectionalHuman2015 %}.
+Creating high-fidelity human avatars is an important topic for metaverse, AR, and VR applications. It requires robust algorithms, including 3D human body and pose reconstruction, generation, and realistic rendering. While at Microsoft Research Asia, the PI contributed to multiple projects focused on these topics {% cite gaoMPSNeRFGeneralizable3D2022a %}, {% cite kimMNETMusicDrivenPluralistic2023 %}.
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">

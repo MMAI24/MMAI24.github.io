@@ -10,7 +10,7 @@ related_publications: true
 
 Digital images and videos are inevitably degraded in the process from content generation to consumption. The acquisition, transmission, scaling, format conversion, or compression of images and videos introduces various types of distortions, such as white noise, Gaussian blur, blocking artifacts, and banding artifacts. Moreover, there are often multiple interacting distortions, which greatly complicates the problem. Since human observers are the ultimate receivers of digital images and videos, quality metrics should be designed from a human-oriented perspective.
 The PI was among the first to apply deep neural networks to image quality assessment
-{% cite kimDeepConvolutionalNeural2017a %}, {% cite kimDeepBlindImage2017 %}, {% cite kimDeepBlindImage2018 %}, {% cite kimDeepCNNBasedBlind2019 %}, {% cite kimDeepLearningHuman2017 %}, {% cite kimDeepVideoQuality2018 %}, {% cite kimFullyDeepBlind2017 %}, {% cite kimMultipleLevelFeaturebased2018 %}, {% cite kimQualityAssessmentPerceptual2014 %}, {% cite kimQualityAssessmentPerceptual2017 %}, {% cite ohBlindDeepS3D2017 %}.
+{% cite kimDeepConvolutionalNeural2017a %}, {% cite kimDeepBlindImage2017 %}, {% cite kimDeepBlindImage2018 %}, {% cite kimDeepCNNBasedBlind2019 %}, {% cite kimDeepLearningHuman2017 %}, {% cite kimDeepVideoQuality2018 %}, {% cite kimFullyDeepBlind2017 %}, {% cite kimMultipleLevelFeaturebased2018 %}, {% cite ohBlindDeepS3D2017 %}.
 
 <div align="center">
     <div class="row">

@@ -12,6 +12,13 @@
   },
   "work": [
     {
+      "name": "Yonsei University",
+      "position": "Assistant Professor",
+      "location": "Seoul, Korea",
+      "startDate": "2024-03-01",
+      "summary": "School of Electrical and Electronic Engineering"
+    },
+    {
       "name": "Microsoft Research Asia",
       "position": "Senior Researcher",
       "location": "Beijing, China",
@@ -68,7 +75,7 @@
   ],
   "activities": [
     {
-      "date": "2024",
+      "date": "2024–Present",
       "name": "Associate editor of IEEE Transactions on Multimedia",
       "icon": "fa-solid fa-earth-americas"
     },
