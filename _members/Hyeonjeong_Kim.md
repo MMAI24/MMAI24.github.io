@@ -1,7 +1,7 @@
 ---
 layout: member_profile
 title: Hyeonjeong Kim
-description: MS Mar 2025-Now
+description: M.S. (Mar 2025–Now)
 interests: Image Steganography
 img: assets/img/members/profile_hjkim.jpg # assets/img/members/profile_jykim.jpg
 importance: 4

@@ -16,5 +16,5 @@ profile:
 ---
 
 - **E-mail**: guts4@yonsei.ac.kr
-- **Research interest**: 3D Computer Vision, VLA model, Generative model
+- **Research interest**: 3D Computer Vision, VLA Models, Generative Models
 - **Internship**: Naver Labs (Mar–Sep 2026)

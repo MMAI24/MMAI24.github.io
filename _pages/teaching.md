@@ -53,12 +53,12 @@ This course explores the theory and applications of deep generative models. It c
 
 ##### **Introduction to Artificial Intelligence** `GEV6101`
 
-Introductory lecture for students of the graduate school of engineering.
+An introductory lecture for students in the Graduate School of Engineering.
 
 ##### **Interdisciplinary AI Engineering** `ENG3406`
 
-Team teaching lecture for undergraduate students.
+A team-taught course for undergraduate students.
 
 ##### **3D Multimodal Image Generation and Evaluation** `ENG6801`
 
-Team teaching lecture for graduate students.
+A team-taught course for graduate students.

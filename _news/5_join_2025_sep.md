@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-[Jungwoon Kang](https://mmai24.github.io/members/), [Jinseong Kim](https://mmai24.github.io/members/), and [Semin Kim](https://mmai24.github.io/members/) joined MMAI Lab as M.S. students.
+[Jungwoon Kang](/members/Jungwoon_Kang/), [Jinseong Kim](/members/Jinseong_Kim/), and [Semin Kim](/members/Semin_Kim/) joined MMAI Lab as M.S. students.

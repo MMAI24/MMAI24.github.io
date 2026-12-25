@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-[Jaegwan Roh](https://mmai24.github.io/members/) joined MMAI Lab as a MS/Ph.D. student. [Hankyeol Lee](https://mmai24.github.io/members/) and [Hyeonjeong Kim](https://mmai24.github.io/members/) joined as M.S. students.
+[Jaegwan Roh](/members/Jaegwan_Roh/) joined MMAI Lab as an M.S./Ph.D. student. [Hankyeol Lee](/members/Hankyeol_Lee/) and [Hyeonjeong Kim](/members/Hyeonjeong_Kim/) joined as M.S. students.

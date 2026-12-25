@@ -1,8 +1,8 @@
 ---
 layout: member_profile
 title: Wooyeol Baek
-description: MS/Ph.D Mar 2026-Now
-interests: Flow matching, Diffusion models
+description: M.S./Ph.D. (Mar 2026–Now)
+interests: Flow Matching, Diffusion Models
 img: assets/img/members/profile_wybaek.jpg # assets/img/members/profile_jykim.jpg
 importance: 3
 category: Graduate Students
@@ -17,4 +17,4 @@ profile:
 ---
 
 - **E-mail**: wooyeol.baek@yonsei.ac.kr
-- **Research interest**: Flow matching, Diffusion models
+- **Research interest**: Flow Matching, Diffusion Models

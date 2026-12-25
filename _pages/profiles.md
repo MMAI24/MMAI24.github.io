@@ -4,6 +4,7 @@ permalink: /people/
 title: people
 # description: Members of MMAI Lab
 nav: false
+published: false # unused theme sample page
 nav_order: 7
 
 profiles:

@@ -1,14 +1,14 @@
 ---
 layout: page
 title: 3D Human Vision & Graphics
-description: 3D human pose estimation and tracking, NeRF-based novel view and pose rendering for human
+description: 3D human pose estimation and tracking, NeRF-based novel view and pose rendering of humans
 img: /assets/img/research/area_human.png
 importance: 8
 category: earlier work
 related_publications: false
 ---
 
-Creating high-fidelity human avatars is a significant topic in metaverse, AR and VR applications. To achieve this, various solid algorithms are necessary, including 3D human body and pose reconstruction, generation, and realistic rendering. During in Microsoft Research Asia, PI contributed to multiple projects focused on these topics {% cite gaoMPSNeRFGeneralizable3D2022a %}, {% cite kimMNETMusicDrivenPluralistic2023 %}, {% cite kimImplementationOmnidirectionalHuman2015 %}.
+Creating high-fidelity human avatars is an important topic for metaverse, AR, and VR applications. It requires robust algorithms, including 3D human body and pose reconstruction, generation, and realistic rendering. While at Microsoft Research Asia, the PI contributed to multiple projects focused on these topics {% cite gaoMPSNeRFGeneralizable3D2022a %}, {% cite kimMNETMusicDrivenPluralistic2023 %}.
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">

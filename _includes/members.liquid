@@ -2,14 +2,14 @@
 {% assign degree_label = "" %}
 {% assign degree_class = "" %}
 {% assign period_text = desc %}
-{% if desc contains 'MS/Ph.D' %}
-  {% assign degree_label = 'MS/Ph.D.' %}
+{% if desc contains 'M.S./Ph.D. (' %}
+  {% assign degree_label = 'M.S./Ph.D.' %}
   {% assign degree_class = 'degree-phd' %}
-  {% assign period_text = desc | remove_first: 'MS/Ph.D' | strip %}
-{% elsif desc contains 'MS ' %}
+  {% assign period_text = desc | remove_first: 'M.S./Ph.D. (' | remove: ')' | strip %}
+{% elsif desc contains 'M.S. (' %}
   {% assign degree_label = 'M.S.' %}
   {% assign degree_class = 'degree-ms' %}
-  {% assign period_text = desc | remove_first: 'MS ' | strip %}
+  {% assign period_text = desc | remove_first: 'M.S. (' | remove: ')' | strip %}
 {% endif %}
 
 <div class="col mb-4">
@@ -34,7 +34,7 @@
           {% if degree_label != "" %}
             <span class="degree-badge {{ degree_class }}">{{ degree_label }}</span>
           {% endif %}
-          <span class="member-period">{{ period_text | replace: '-', ' – ' }}</span>
+          <span class="member-period">{{ period_text | replace: '–', ' – ' }}</span>
         </div>
         {% if project.interests %}
           <p class="member-interests">{{ project.interests }}</p>

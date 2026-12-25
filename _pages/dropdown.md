@@ -2,6 +2,7 @@
 layout: page
 title: submenus
 nav: false
+published: false # unused theme sample page
 nav_order: 8
 dropdown: true
 children:
