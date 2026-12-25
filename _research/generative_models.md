@@ -14,7 +14,7 @@ We develop generative models that are controllable and that respect the geometry
 
 **SHERPA** generates 360° panoramas across a wide range of scenes and styles. Fine-tuning on limited panorama data teaches a model spherical geometry but narrows its style, so SHERPA learns geometry and style with two separate adapters {% cite kangSHERPAStyleAwareAdaptation2026 %}.
 
-**Image-to-panorama completion** expands an ordinary photo into a full 360° panorama. We keep a pretrained image-filling model frozen and add small adapters that act only on the parts the photo does not show, so what was seen stays as it was {% cite kangPreserveWhatSeen2026 %}. [Paper](https://doi.org/10.1145/3828644.3857005)
+**Image-to-panorama completion** expands an ordinary photo into a full 360° panorama. We keep a pretrained image-filling model frozen and add small adapters that act only on the parts the photo does not show, so what was seen stays as it was {% cite kangPreserveWhatSeen2026 %}.
 
 ## 3D asset generation
 
