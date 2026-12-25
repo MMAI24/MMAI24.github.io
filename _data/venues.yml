@@ -1,9 +1,58 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
-  color: "#00369f"
+# Badge colors by venue type. The colors are set in _sass/_lab.scss.
 
-"PhysRev":
-  url: https://journals.aps.org/
+# Conferences
+"AAAI":
+  color: "var(--lab-venue-conference)"
 
-"Vision":
-  color: "#009f36"
+"APSIPA":
+  color: "var(--lab-venue-conference)"
+
+"CVMP":
+  color: "var(--lab-venue-conference)"
+
+"CVPR":
+  color: "var(--lab-venue-conference)"
+
+"CVPRW":
+  color: "var(--lab-venue-conference)"
+
+"ECCV":
+  color: "var(--lab-venue-conference)"
+
+"ICASSP":
+  color: "var(--lab-venue-conference)"
+
+"ICCV":
+  color: "var(--lab-venue-conference)"
+
+"ICCVW":
+  color: "var(--lab-venue-conference)"
+
+"ICLR":
+  color: "var(--lab-venue-conference)"
+
+# Journals
+"JSTSP":
+  color: "var(--lab-venue-journal)"
+
+"Science Advances":
+  color: "var(--lab-venue-journal)"
+
+"SPM":
+  color: "var(--lab-venue-journal)"
+
+"TCSVT":
+  color: "var(--lab-venue-journal)"
+
+"TIP":
+  color: "var(--lab-venue-journal)"
+
+"TNNLS":
+  color: "var(--lab-venue-journal)"
+
+"TPAMI":
+  color: "var(--lab-venue-journal)"
+
+# Preprints
+"arXiv":
+  color: "var(--lab-venue-preprint)"
