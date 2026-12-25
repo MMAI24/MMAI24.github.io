@@ -9,69 +9,56 @@ nav_order: 9
 
 ---
 
-#### <span style="color:#d0d0d0">Courses</span>
+#### <span style="color:#d0d0d0">Undergraduate courses</span>
 
-##### Undergraduate
+##### **Data Structures and Algorithms** `EEE2020`
 
-- **Data Structures and Algorithm** `EEE2020`
-- **Machine Learning** `EEE3314`
-- **Fundamental Computer Vision** `EEE3545`
-- **Digital Signal Processing** `EEE4420`
-- **Deep Learning Lab** `EEE4423`
+This course explores key data structures and algorithms using the C++ language. Starting with an introduction to C and C++ programming, it covers array lists, linked lists, queues, stacks, trees, hash tables, and graphs, along with sorting, searching, and shortest path algorithms. Students analyze the performance of each method and implement them through programming assignments and projects.
 
-##### Graduate
+##### **Machine Learning** `EEE3314`
 
-- **Neural 3D Vision** `EEE6342`
-- **Generative AI for Multimedia** `EEE8322`
+This course introduces the basic concepts of artificial intelligence and machine learning, and how to implement and evaluate them in practice. Topics include linear models, optimization, generalization and model selection, decision trees and ensembles, clustering, and dimensionality reduction, followed by neural networks, CNNs, Transformers, and an introduction to generative models.
+
+##### **Fundamental Computer Vision** `EEE3545`
+
+This course introduces computer vision with a focus on modern deep learning. It covers convolutional neural networks and Vision Transformers for image classification, object detection, and semantic segmentation. It then moves on to 3D computer vision, including camera models, 3D reconstruction, and neural rendering, and concludes with deep generative models for images and videos.
+
+##### **Digital Signal Processing** `EEE4420`
+
+This course covers the fundamental mathematical theories of digital signal processing, including time- and frequency-domain analysis of digital signals, the z-transform, sampling, the Discrete Fourier Transform (DFT), and digital filters. It also explores how these theories apply to modern artificial intelligence algorithms.
+
+##### **Deep Learning Lab** `EEE4423`
+
+This is a laboratory course in which students practice deep learning through hands-on implementation.
 
 <br/>
 
 ---
 
-#### <span style="color:#d0d0d0">2025 1st semester</span>
+#### <span style="color:#d0d0d0">Graduate courses</span>
 
-##### **Data Structures and Algorithm** `EEE2020-03`
+##### **Neural 3D Vision** `EEE6342`
 
-In this course, we explore key data structures and algorithms (DSA) using the C++ language. Data structures and algorithms are fundamental building blocks that teach you how to solve complex problems efficiently and write optimized code. They are essential to improve your programming skills and crucial for technical interviews at top tech companies.
-The curriculum starts with an introduction to C and C++ programming, including arrays, pointers, structures, and classes. We then cover various data structures, including array lists, linked lists, queues, stacks, trees, hash tables, and graphs. Additionally, we discuss important algorithms, such as sorting, searching, and shortest path problems.
+This course explores the principles of 3D computer vision, from classical projective geometry to neural rendering techniques such as NeRF and 3D Gaussian Splatting. It also covers surface reconstruction, dynamic scene modeling, large reconstruction models, and the foundations of 3D generative AI.
 
-##### **Introduction to Artificial Intelligence** `GEV6101-01`
+##### **Generative Artificial Intelligence for Multimedia** `EEE8322`
 
-Introductory lecture for students of graduate school of engineering.
+This course explores the theory and applications of deep generative models. It covers variational autoencoders (VAEs), generative adversarial networks (GANs), autoregressive models, and normalizing flows, with particular attention to diffusion models, flow matching, and recent multimodal generative models.
 
-##### **Interdisciplinary AI Engineering** `ENG3406-01`
+<br/>
+
+---
+
+#### <span style="color:#d0d0d0">Team teaching and introductory lectures</span>
+
+##### **Introduction to Artificial Intelligence** `GEV6101`
+
+Introductory lecture for students of the graduate school of engineering.
+
+##### **Interdisciplinary AI Engineering** `ENG3406`
 
 Team teaching lecture for undergraduate students.
 
-<br/>
-
----
-
-#### <span style="color:#d0d0d0">2024 2nd semester</span>
-
-##### **Generative AI for Multimedia** `EEE8322-01`
-
-In this course, we explorer the recent advances of deep generative models. The coursework covers important theories and applications of various generative models, including VAEs (Variational Autoencoders), GANs (Generative Adversarial Networks), autoregressive models, normalizing flows, diffusion models, and recent multimodal generative models.
-
-##### **Data Structures and Algorithm** `EEE2020-03`
-
-In this course, we explore key data structures and algorithms (DSA) using the C++ language. Data structures and algorithms are fundamental building blocks that teach you how to solve complex problems efficiently and write optimized code. They are essential to improve your programming skills and crucial for technical interviews at top tech companies.
-The curriculum starts with an introduction to C and C++ programming, including arrays, pointers, structures, and classes. We then cover various data structures, including array lists, linked lists, queues, stacks, trees, hash tables, and graphs. Additionally, we discuss important algorithms, such as sorting, searching, and shortest path problems.
-
-##### **3D Multimodal Image Generation and Evaluation** `ENG6801-01`
+##### **3D Multimodal Image Generation and Evaluation** `ENG6801`
 
 Team teaching lecture for graduate students.
-
-##### **Interdisciplinary AI Engineering** `ENG3406-01`
-
-Team teaching lecture for undergraduate students.
-
-<br/>
-
----
-
-#### <span style="color:#d0d0d0">2024 1st semester</span>
-
-##### **Digital Signal Processing** `EEE4420-03`
-
-This course covers the fundamental mathematical theories of digital signal processing, including interpretations and methods in the time and frequency domains of digital signals, Discrete Fourier Transform (DFT), sampling, and digital filters. Furthermore, the course explores the application of digital signal processing theories to modern artificial intelligence algorithms.
