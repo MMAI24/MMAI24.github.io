@@ -1,6 +1,6 @@
 {% assign desc = project.description | strip %}
-{% assign degree_label = "" %}
-{% assign degree_class = "" %}
+{% assign degree_label = '' %}
+{% assign degree_class = '' %}
 {% assign period_text = desc %}
 {% if desc contains 'M.S./Ph.D. (' %}
   {% assign degree_label = 'M.S./Ph.D.' %}
@@ -31,7 +31,7 @@
       <div class="card-body member-card-body">
         <h5 class="card-title member-card-name">{{ project.title }}</h5>
         <div class="member-card-meta">
-          {% if degree_label != "" %}
+          {% if degree_label != '' %}
             <span class="degree-badge {{ degree_class }}">{{ degree_label }}</span>
           {% endif %}
           <span class="member-period">{{ period_text | replace: '–', ' – ' }}</span>

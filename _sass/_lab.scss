@@ -1,0 +1,34 @@
+// MMAI Lab brand colors and navigation bar logo.
+// Everything else follows the standard al-folio style.
+
+:root {
+  --global-theme-color: #4787b5;
+  --global-hover-color: #4787b5;
+  --lab-logo-ink: #111c2e;
+  --lab-logo-accent: #0e7c86;
+  --lab-logo-tint: #7ab7bc;
+}
+
+html[data-theme="dark"] {
+  --global-theme-color: #2698ba;
+  --global-hover-color: #2698ba;
+  --lab-logo-ink: #edf2f5;
+  --lab-logo-accent: #4db9bf;
+  --lab-logo-tint: #377275;
+}
+
+.lab-logo-ink {
+  fill: var(--lab-logo-ink);
+}
+
+.lab-logo-accent {
+  fill: var(--lab-logo-accent);
+}
+
+.lab-logo-tint {
+  fill: var(--lab-logo-tint);
+}
+
+.navbar-brand.symbol svg {
+  vertical-align: middle;
+}

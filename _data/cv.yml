@@ -1,97 +1,72 @@
-- title: General Information
-  type: map
-  contents:
-    - name: Full Name
-      value: Albert Einstein
-    - name: Date of Birth
-      value: 14th March 1879
-    - name: Languages
-      value: English, German
+cv:
+  name: Jongyoo Kim
+  label: Assistant Professor
+  email: jy.kim@yonsei.ac.kr
+  phone: "+82-2-2123-2869"
+  address:
+    street: C625, Engineering Hall III, Yonsei University
+    city: Seoul
+    region: Korea
+  summary: >-
+    I study 3D/4D human-object interaction, scene geometry and motion, image and 3D generation, trustworthy generative AI, and learning from model weights.
+    See my [Google Scholar](https://scholar.google.com/citations?user=2Q07zusAAAAJ&hl=en&oi=ao) profile.
 
-- title: Education
-  type: time_table
-  contents:
-    - title: PhD
-      institution: University of Zurich, Zurich, Switzerland
-      year: 1905
-      description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sub-description 1.
-            - Sub-description 2.
-    - title: Federal teaching diploma
-      institution: Eidgenössische Technische Hochschule, Zurich, Switzerland
-      year: 1900
-      description:
-        - Description 1.
-        - Description 2.
+  sections:
+    Experience:
+      - company: Yonsei University
+        position: Assistant Professor
+        location: Seoul, Korea
+        start_date: "2024-03"
+        summary: School of Electrical and Electronic Engineering
+      - company: Microsoft Research Asia
+        position: Senior Researcher
+        location: Beijing, China
+        start_date: "2018-03"
+        end_date: "2024-01"
+        summary: I worked on computer vision and graphics research, focusing on human faces, bodies, and motion.
+        highlights:
+          - Computer vision, machine learning, and computer graphics
+      - company: IEEE 3333.1 Human Factors for Visual Experiences Working Group
+        position: Secretary
+        location: Seoul, Korea
+        start_date: "2015-07"
+        end_date: "2017-09"
+        highlights:
+          - Standardization
 
-- title: Experience
-  type: time_table
-  contents:
-    - title: Professor of Theoretical Physics
-      institution: Institute for Advanced Study, Princeton University
-      year: 1933 - 1955
-      description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sub-description 1.
-            - Sub-description 2.
-    - title: Visiting Professor
-      institution: California Institute of Technology, Pasadena, California, US
-      year: 1933
-      description:
-        - Description 1.
-        - Description 2.
+    Education:
+      - institution: Yonsei University, Seoul, Korea
+        location: Seoul, Korea
+        url: https://www.yonsei.ac.kr/
+        area: Electrical and Electronic Engineering
+        studyType: Ph.D.
+        start_date: "2011-03"
+        end_date: "2018-02"
+      - institution: Yonsei University, Seoul, Korea
+        location: Seoul, Korea
+        url: https://www.yonsei.ac.kr/
+        area: Electrical and Electronic Engineering
+        studyType: B.S.
+        start_date: "2007-03"
+        end_date: "2011-02"
 
-    - title: Director
-      institution: Kaiser Wilhelm Institute for Physics, Berlin, Germany.
-      year: 1917-1933
+    Awards:
+      - title: 3rd Place, Glint360K Track, ICCV 2021 Masked Face Recognition Challenge
+        date: "2021"
+        awarder: ICCV 2021 MFR workshop
+      - title: Bronze Best Paper Award
+        date: "2016"
+        awarder: IEEE Seoul Section Student Paper Contest
+      - title: Global Ph.D. Fellowship
+        date: "2011–2016"
+        awarder: National Research Foundation of Korea
 
-    - title: Professor of Theoretical Physics
-      institution: Karl-Ferdinand University, Prague, Czechoslovakia
-      year: 1911 - 1917
-      description:
-
-    - title: Associate Professor of Theoretical Physics
-      institution: University of Zurich, Zurich, Switzerland
-      year: 1909 - 1911
-
-- title: Open Source Projects
-  type: time_table
-  contents:
-    - title: <a href="https://github.com/alshedivat/al-folio">al-folio</a>
-      year: 2015-now
-      description: A beautiful, simple, clean, and responsive Jekyll theme for academics.
-
-- title: Honors and Awards
-  type: time_table
-  contents:
-    - year: 1921
-      items:
-        - Nobel Prize in Physics
-        - Matteucci Medal
-    - year: 2029
-      items:
-        - Max Planck Medal
-
-- title: Academic Interests
-  type: nested_list
-  contents:
-    - title: Topic 1.
-      items:
-        - Description 1.
-        - Description 2.
-    - title: Topic 2.
-      items:
-        - Description 1.
-        - Description 2.
-
-- title: Other Interests
-  type: list
-  contents:
-    - <u>Hobbies:</u> Hobby 1, Hobby 2, etc.
+    Activities:
+      - label: 2024–Present
+        details: Associate editor of IEEE Transactions on Multimedia
+      - label: "2024"
+        details: Session chair of ICASSP 2024, Seoul, Korea
+      - label: "2024"
+        details: Lecturer, 1st AI Short Course 2024, Korea Multimedia Society
+      - label: "2023"
+        details: Presenter, KIST Connective AI, Seoul, Korea
