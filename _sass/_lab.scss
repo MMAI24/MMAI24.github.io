@@ -1,0 +1,173 @@
+// MMAI Lab look, layered on top of al_folio_core
+
+:root {
+  --global-theme-color: #4787b5;
+  --global-hover-color: #4787b5;
+  --lab-logo-ink: #111c2e;
+  --lab-logo-accent: #0e7c86;
+  --lab-logo-tint: #7ab7bc;
+}
+
+html[data-theme="dark"] {
+  --global-theme-color: #2698ba;
+  --global-hover-color: #2698ba;
+  --lab-logo-ink: #edf2f5;
+  --lab-logo-accent: #4db9bf;
+  --lab-logo-tint: #377275;
+}
+
+// Lab logo, drawn inline so that it follows the light and dark themes
+.lab-logo {
+  display: block;
+  width: 100%;
+  max-width: 220px;
+  height: auto;
+  margin: 0 auto 1rem;
+}
+
+.lab-logo-ink {
+  fill: var(--lab-logo-ink);
+}
+
+.lab-logo-accent {
+  fill: var(--lab-logo-accent);
+}
+
+.lab-logo-tint {
+  fill: var(--lab-logo-tint);
+}
+
+.profile img {
+  width: 80%;
+}
+
+// Navigation bar: keep the inline logo from stretching the bar
+.navbar-brand.symbol svg {
+  vertical-align: middle;
+}
+
+// Utilities used by our pages that al_folio_core does not ship
+.col-auto {
+  padding-right: 15px;
+  padding-left: 15px;
+}
+
+.row-cols-sm-2 > *,
+.row-cols-lg-3 > * {
+  flex: 0 0 100%;
+  max-width: 100%;
+}
+
+@media (min-width: 576px) {
+  .row-cols-sm-2 > * {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+}
+
+@media (min-width: 992px) {
+  .row-cols-lg-3 > * {
+    flex: 0 0 33.333333%;
+    max-width: 33.333333%;
+  }
+}
+
+// al_folio_core lets .mt-3 win over .mt-md-0. Its utilities are !important inside
+// a cascade layer, so the correction has to be made in the same layer.
+@layer components {
+  @media (min-width: 768px) {
+    .mt-3.mt-md-0,
+    .mt-2.mt-md-0 {
+      margin-top: 0 !important;
+    }
+  }
+}
+
+b,
+strong {
+  font-weight: 500;
+}
+
+hr {
+  height: 0;
+  margin: 1rem 0;
+  border: 0;
+  border-top: 1px solid var(--global-divider-color);
+}
+
+.contact-icons i {
+  width: auto;
+}
+
+// Cards
+.card-body {
+  font-weight: 400;
+}
+
+.card-title {
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+.card-text {
+  color: #747373;
+}
+
+html[data-theme="dark"] .card-text {
+  color: var(--global-text-color-light);
+}
+
+.badge {
+  box-shadow:
+    0 2px 5px 0 rgba(0, 0, 0, 0.16),
+    0 2px 10px 0 rgba(0, 0, 0, 0.12);
+}
+
+.publications .links a.btn {
+  text-transform: uppercase;
+}
+
+// Curriculum vitae
+.cv {
+  .card-title {
+    font-weight: 300;
+  }
+
+  .list-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 0;
+    padding-left: 0;
+    color: var(--global-text-color);
+    font-size: 1rem;
+    font-weight: 300;
+    line-height: 1.5;
+  }
+
+  .list-group-item {
+    display: block;
+    padding: 0.75rem 1.25rem;
+    border-bottom: 1px solid var(--global-divider-color);
+
+    &:last-child {
+      border-bottom: 0;
+    }
+  }
+
+  .items {
+    margin-bottom: 0;
+  }
+
+  .table-cv td {
+    padding: 0;
+    border: 0;
+  }
+
+  .table-cv-map td {
+    padding: 0.25rem 0.5rem 0.25rem 0.25rem;
+  }
+
+  .badge {
+    vertical-align: middle;
+  }
+}
