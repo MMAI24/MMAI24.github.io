@@ -4,20 +4,20 @@ Source of the [Multimedia AI Lab](https://mmai.yonsei.ac.kr/) website at Yonsei 
 
 ## Where things are
 
-| What                    | Where                                                           |
-| ----------------------- | --------------------------------------------------------------- |
-| Pages                   | `_pages/`                                                       |
-| Members                 | `_members/`, photos in `assets/img/members/`                    |
-| Research areas          | `_research/`, images in `assets/img/research/`                  |
-| News                    | `_news/`                                                        |
-| Publications            | `_bibliography/papers.bib`                                      |
-| CV                      | `assets/json/resume.json`                                       |
-| Social links            | `_data/socials.yml`                                             |
-| Site settings           | `_config.yml`                                                   |
-| Lab colors and styles   | `_sass/_lab.scss`, `_sass/_members.scss`                        |
-| Changed theme templates | `_layouts/`, `_includes/` (listed in `.al-folio-overrides.yml`) |
+| What                           | Where                                                                        |
+| ------------------------------ | ---------------------------------------------------------------------------- |
+| Pages                          | `_pages/`                                                                    |
+| Members                        | `_members/`, photos in `assets/img/members/`                                 |
+| Research areas                 | `_research/`, images in `assets/img/research/`                               |
+| News                           | `_news/`                                                                     |
+| Publications                   | `_bibliography/papers.bib`                                                   |
+| CV                             | `_data/cv.yml`                                                               |
+| Social links                   | `_data/socials.yml`                                                          |
+| Site settings                  | `_config.yml`                                                                |
+| Lab colors and navigation logo | `_sass/_lab.scss`                                                            |
+| Changed theme files            | `_includes/header.liquid` (logo), `assets/css/main.scss` (loads `_lab.scss`) |
 
-Everything else in the theme (layouts, scripts, styles) comes from the `al_*` gems pinned in `Gemfile`. A file in this repository with the same path as a theme file replaces it.
+Everything else in the theme (layouts, scripts, styles) comes from the `al_*` gems pinned in `Gemfile`. A file in this repository with the same path as a theme file replaces it, so prefer the standard theme style and add such files only when needed. They are tracked in `.al-folio-overrides.yml`.
 
 ## Preview locally
 

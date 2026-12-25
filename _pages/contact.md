@@ -22,11 +22,8 @@ If you are interested, please contact Prof. Jongyoo Kim:
 - **Email**: jy.kim[at]yonsei.ac.kr
 - **Office**: C625, Engineering Hall III
 
-<div class="row mt-3">
-    <div class="col-auto mt-3 mt-md-0">
-        <img src="/assets/img/icon_256.png" height=100>
-    </div>
-    <div class="col-auto mt-3 mt-md-0">
-        <img src="/assets/img/yonsei_kor_eng.png" height=100>
-    </div>
-</div>
+<p>
+  <img src="/assets/img/icon_256.png" height="100" alt="MMAI Lab">
+  &emsp;
+  <img src="/assets/img/yonsei_kor_eng.png" height="100" alt="Yonsei University">
+</p>

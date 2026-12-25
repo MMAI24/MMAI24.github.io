@@ -6,9 +6,9 @@ permalink: /
 
 profile:
   align: right
-  logo: true # shows the lab logo (_includes/lab_logo.liquid) instead of an image
-  # more_info: >
-  #   <p>PI: Jongyoo Kim</p>
+  more_info: >
+    <img class="only-light" src="/assets/img/lab_logo_light.svg" alt="MMAI Lab logo">
+    <img class="only-dark" src="/assets/img/lab_logo_dark.svg" alt="MMAI Lab logo">
 
 news: true # includes a list of news items
 selected_papers: false # includes a list of papers marked as "selected={true}"

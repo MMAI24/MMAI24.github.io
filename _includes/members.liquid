@@ -1,43 +1,14 @@
-{% assign desc = project.description | strip %}
-{% assign degree_label = '' %}
-{% assign degree_class = '' %}
-{% assign period_text = desc %}
-{% if desc contains 'M.S./Ph.D. (' %}
-  {% assign degree_label = 'M.S./Ph.D.' %}
-  {% assign degree_class = 'degree-phd' %}
-  {% assign period_text = desc | remove_first: 'M.S./Ph.D. (' | remove: ')' | strip %}
-{% elsif desc contains 'M.S. (' %}
-  {% assign degree_label = 'M.S.' %}
-  {% assign degree_class = 'degree-ms' %}
-  {% assign period_text = desc | remove_first: 'M.S. (' | remove: ')' | strip %}
-{% endif %}
-
 <div class="col mb-4">
-  <a class="member-card-link" href="{% if project.redirect %}{{ project.redirect }}{% else %}{{ project.url | relative_url }}{% endif %}">
-    <div class="card h-100 member-card">
-      {% if project.img %}
-        <div class="member-photo-wrap">
-          {%
-            include figure.liquid
-            loading="eager"
-            path=project.img
-            sizes="(min-width: 992px) 280px, (min-width: 576px) 45vw, 90vw"
-            alt=project.title
-            class="member-photo"
-            cache_bust=true
-          %}
-        </div>
+  <a href="{{ member.url | relative_url }}">
+    <div class="card h-100 hoverable">
+      {% if member.img %}
+        {% include figure.liquid loading="eager" path=member.img sizes="250px" alt=member.title class="card-img-top" %}
       {% endif %}
-      <div class="card-body member-card-body">
-        <h5 class="card-title member-card-name">{{ project.title }}</h5>
-        <div class="member-card-meta">
-          {% if degree_label != '' %}
-            <span class="degree-badge {{ degree_class }}">{{ degree_label }}</span>
-          {% endif %}
-          <span class="member-period">{{ period_text | replace: '–', ' – ' }}</span>
-        </div>
-        {% if project.interests %}
-          <p class="member-interests">{{ project.interests }}</p>
+      <div class="card-body">
+        <h2 class="card-title">{{ member.title }}</h2>
+        <p class="card-text">{{ member.description }}</p>
+        {% if member.interests %}
+          <p class="card-text">{{ member.interests }}</p>
         {% endif %}
       </div>
     </div>
