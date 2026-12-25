@@ -207,6 +207,27 @@ ul.task-list input[type="checkbox"] {
   }
 }
 
+// Lab logo, drawn inline so that it follows the light and dark themes
+.lab-logo {
+  display: block;
+  width: 100%;
+  max-width: 220px;
+  height: auto;
+  margin: 0 auto 1rem;
+}
+
+.lab-logo-ink {
+  fill: var(--lab-logo-ink);
+}
+
+.lab-logo-accent {
+  fill: var(--lab-logo-accent);
+}
+
+.lab-logo-tint {
+  fill: var(--lab-logo-tint);
+}
+
 .profile.float-right {
   margin-left: 1rem;
 }

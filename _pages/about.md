@@ -6,8 +6,7 @@ permalink: /
 
 profile:
   align: right
-  image: icon.png
-  image_circular: true # crops the image to make it circular
+  logo: true # shows the lab logo (_includes/lab_logo.liquid) instead of an image
   # more_info: >
   #   <p>PI: Jongyoo Kim</p>
 
