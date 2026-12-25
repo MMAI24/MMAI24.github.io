@@ -3,9 +3,28 @@ layout: page
 permalink: /teaching/
 title: teaching
 # description: Materials for courses you taught. Replace this text with your description.
-nav: false
+nav: true
 nav_order: 9
 ---
+
+---
+
+#### <span style="color:#d0d0d0">Courses</span>
+
+##### Undergraduate
+
+- **Data Structures and Algorithm** `EEE2020`
+- **Machine Learning** `EEE3314`
+- **Fundamental Computer Vision** `EEE3545`
+- **Digital Signal Processing** `EEE4420`
+- **Deep Learning Lab** `EEE4423`
+
+##### Graduate
+
+- **Neural 3D Vision** `EEE6342`
+- **Generative AI for Multimedia** `EEE8322`
+
+<br/>
 
 ---
 
