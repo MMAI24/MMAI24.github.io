@@ -32,13 +32,13 @@ latest_posts:
 **Principal Investigator (PI)**: Prof. <a href='/cv/'>Jongyoo Kim</a><br>
 **Team Members**: <a href='/members/'>Click here</a>
 
-We are a cutting-edge research lab focussing on (but not limited to)
+We study how machines perceive, reconstruct, and generate the visual world. Our current research covers five areas:
 
-- Generative AI for multimedia, Text-to-image, Text-to-video, Text-to-3D
-- 3D avatar, 3D face/human/motion reconstruction & tracking
-- 2D/3D computer vision
-- Computer graphics, 3D Gaussian splatting, NeRF
-- Multimedia signal processing, Image/video quality assessment
+- [3D/4D human-object interaction]({{ '/research/human_object_interaction/' | relative_url }}): reconstructing bodies, articulated hands, and the objects they hold
+- [3D/4D scene geometry and motion]({{ '/research/scene_reconstruction/' | relative_url }}): reconstructing scenes and tracking objects from everyday videos and diverse cameras
+- [Image, panorama, and 3D generation]({{ '/research/generative_models/' | relative_url }}): creating and editing visual content with diffusion and flow models
+- [Trustworthy generative AI]({{ '/research/trustworthy_generative_ai/' | relative_url }}): watermarking, concept erasure, and detection of AI-generated content
+- [Learning from model weights]({{ '/research/learning_from_model_weights/' | relative_url }}): treating trained neural networks as data to understand what they have learned
 
 We are passionate about pushing the boundaries of technology to advance the next generation of multimedia innovations. If you're looking to make an impact in these exciting fields, we invite you to explore opportunities with us 🔥.
 
