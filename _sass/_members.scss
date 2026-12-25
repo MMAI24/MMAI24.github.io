@@ -43,14 +43,18 @@
       box-shadow: 0 0 0 2px rgba(128, 128, 128, 0.25);
     }
 
+    // A darker brand color keeps the white label readable. The theme sets a
+    // color on every span, so the label needs its own.
     &.active {
-      color: #ffffff;
-      background-color: var(--global-theme-color);
-      border-color: var(--global-theme-color);
+      background-color: color-mix(in srgb, var(--global-theme-color) 80%, black);
+      border-color: transparent;
+
+      span {
+        color: #ffffff;
+      }
 
       .member-tab-count {
-        color: #ffffff;
-        background-color: rgba(255, 255, 255, 0.22);
+        background-color: rgba(0, 0, 0, 0.2);
       }
     }
   }
