@@ -11,7 +11,7 @@ horizontal: true
 
 <!-- pages/research.md -->
 
-We study how machines perceive, reconstruct, and generate the visual world. Our current work covers four areas, from people interacting with objects to the neural networks themselves.
+We study how machines perceive, reconstruct, and generate the visual world. Our current work covers five areas, from reconstructing people and scenes in 3D to building generative models that can be trusted.
 
 <div class="research">
 {% if site.enable_project_categories and page.display_categories %}

@@ -18,8 +18,8 @@ We develop generative models that are controllable and that respect the geometry
 
 **REVIVE 3D** turns flat images, which often produce thin 3D shapes, into assets with convincing volume. It inflates the foreground into a coarse 3D prior and refines it with a pretrained 3D generative model. The same framework supports image-conditioned 3D editing {% cite leeREVIVE3DRefinement2026 %}. [Project page](https://guts4.github.io/REVIVE3D/)
 
-## Sampling and responsible use
+## Guidance for flow models
 
-**Scaled Momentum Guidance** improves how closely flow models follow a prompt. It needs no additional training and adds no extra computation {% cite baekScaledMomentumGuidance2025 %}. We also work on reviewing generated video for similarity to source material, to support copyright-risk analysis {% cite baekTrainingFreeIdentityCentered2026 %}.
+**Scaled Momentum Guidance** improves how closely flow models follow a prompt. It needs no additional training and adds no extra computation {% cite baekScaledMomentumGuidance2025 %}.
 
-For background, see our overview of [diffusion- and flow-based generation]({{ '/research/field_diffusion/' | relative_url }}).
+For how we protect and verify generated content, see [Trustworthy Generative AI]({{ '/research/trustworthy_generative_ai/' | relative_url }}). For background, see our overview of [diffusion- and flow-based generation]({{ '/research/field_diffusion/' | relative_url }}).

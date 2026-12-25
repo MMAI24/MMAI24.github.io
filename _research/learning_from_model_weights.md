@@ -1,14 +1,14 @@
 ---
 layout: page
-title: Weight-Space Learning
+title: Learning from Model Weights
 description: Treating trained neural networks as data to understand what they have learned
-img: /assets/img/research/area_weight_space.png
-importance: 4
+img: /assets/img/research/area_weights.png
+importance: 5
 category: current research
 related_publications: true
 ---
 
-Public repositories now hold very large numbers of trained models, many with little documentation. Weight-space learning treats the networks themselves as data: given only a model's weights, what can we tell about what it has learned?
+Public repositories now hold very large numbers of trained models, many with little documentation. We treat the networks themselves as data: given only a model's weights, what can we tell about what it has learned? This field is also known as weight-space learning.
 
 ## Recent work
 

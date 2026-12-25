@@ -3,7 +3,7 @@ layout: page
 title: Diffusion-/Flow-based Generation
 description: Modeling data distributions via diffusion processes and flow matching for efficient generative learning.
 img: /assets/research/image/generate.png
-importance: 11
+importance: 12
 related_publications: false
 ---
 
