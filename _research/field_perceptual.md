@@ -3,8 +3,8 @@ layout: page
 title: Perceptual Image Processing
 description: Image & video quality assessment, AR/VR QoE assessment
 img: /assets/img/perception.jpg
-importance: 4
-category: research
+importance: 10
+category: earlier work
 related_publications: true
 ---
 
@@ -15,7 +15,7 @@ PI is one of the first pioneers applying deep neural networks to the domain of i
 <div align="center">
     <div class="row">
         <div class="col-sm mt-3 mt-md-0">
-            {% include figure.liquid loading="eager" path="assets/img/research/iqa_ssim.png" width=500 title="SSIM" class="img-fluid" %}
+            {% include figure.liquid loading="eager" path="assets/img/research/iqa_ssim.jpg" width=500 title="SSIM" class="img-fluid" %}
         </div>
     </div>
 </div>
