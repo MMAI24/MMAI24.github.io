@@ -572,11 +572,6 @@ ninja.data = [{
           description: "another project with an image 🎉",
           section: "Projects",handler: () => {
               window.location.href = "/projects/9_project/";
-            },},{id: "research-high-fidelity-avatar",
-          title: 'High Fidelity Avatar',
-          description: "Generating high-fidelity 3D avatars from 2D images.",
-          section: "Research",handler: () => {
-              window.location.href = "/research/field_avatar/";
             },},{id: "research-diffusion-flow-based-generation",
           title: 'Diffusion-/Flow-based Generation',
           description: "Modeling data distributions via diffusion processes and flow matching for efficient generative learning.",
@@ -607,6 +602,31 @@ ninja.data = [{
           description: "Generating photorealistic textures for 3D objects from text prompts",
           section: "Research",handler: () => {
               window.location.href = "/research/field_texture/";
+            },},{id: "research-image-panorama-amp-3d-generation",
+          title: 'Image, Panorama &amp;amp; 3D Generation',
+          description: "Creating and editing images, 360° panoramas, and 3D assets with diffusion and flow models",
+          section: "Research",handler: () => {
+              window.location.href = "/research/generative_models/";
+            },},{id: "research-3d-4d-human-object-interaction",
+          title: '3D/4D Human-Object Interaction',
+          description: "Reconstructing bodies, articulated hands, and the objects they hold from a single image or video",
+          section: "Research",handler: () => {
+              window.location.href = "/research/human_object_interaction/";
+            },},{id: "research-learning-from-model-weights",
+          title: 'Learning from Model Weights',
+          description: "Treating trained neural networks as data to understand what they have learned",
+          section: "Research",handler: () => {
+              window.location.href = "/research/learning_from_model_weights/";
+            },},{id: "research-3d-4d-scene-geometry-amp-motion",
+          title: '3D/4D Scene Geometry &amp;amp; Motion',
+          description: "Reconstructing scenes and tracking objects from everyday videos and diverse cameras",
+          section: "Research",handler: () => {
+              window.location.href = "/research/scene_reconstruction/";
+            },},{id: "research-trustworthy-generative-ai",
+          title: 'Trustworthy Generative AI',
+          description: "Watermarking, concept erasure, and detection of AI-generated content",
+          section: "Research",handler: () => {
+              window.location.href = "/research/trustworthy_generative_ai/";
             },},{
         id: 'social-email',
         title: 'email',
