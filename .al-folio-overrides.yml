@@ -13,5 +13,5 @@ overrides:
     gem_version: 1.0.15
     upstream_path: assets/css/main.scss
     upstream_sha256: 437c6c911c596391413e435dc0ea7095e682e85c572c1fd3fff69f9597455b3e
-    local_sha256: 34e538e2e523a4dbabf9323877fd386ecc2b8dd94d677426a5a0ce00d37e329f
+    local_sha256: 2882d389c9250c9dd4493a339c3aa7e473b6ed3b475cb14a8b21542ca7e8aadf
     acknowledged_at: '2026-12-25'
