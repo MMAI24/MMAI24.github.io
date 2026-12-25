@@ -6,8 +6,7 @@ permalink: /
 
 profile:
   align: right
-  image: icon.png
-  image_circular: true # crops the image to make it circular
+  logo: true # shows the lab logo (_includes/lab_logo.liquid) instead of an image
   # more_info: >
   #   <p>PI: Jongyoo Kim</p>
 
@@ -28,19 +27,19 @@ latest_posts:
 
 <!-- ## Welcome to **Multimedia AI** Lab (`MMAI Lab`)<br> -->
 
-@<a href='https://www.yonsei.ac.kr/'>Yonsei University</a> Electrical and Electronic Engineering
+School of Electrical and Electronic Engineering, <a href='https://www.yonsei.ac.kr/'>Yonsei University</a>
 <br>
 **Principal Investigator (PI)**: Prof. <a href='/cv/'>Jongyoo Kim</a><br>
-**Team Members**: <a href='/members/'>Click here</a>
+**Team**: <a href='/members/'>Meet our members</a>
 
-We are a cutting-edge research lab focussing on (but not limited to)
+We study how machines perceive, reconstruct, and generate the visual world. Our current research covers five areas:
 
-- Generative AI for multimedia, Text-to-image, Text-to-video, Text-to-3D
-- 3D avatar, 3D face/human/motion reconstruction & tracking
-- 2D/3D computer vision
-- Computer graphics, 3D Gaussian splatting, NeRF
-- Multimedia signal processing, Image/video quality assessment
+- [3D/4D human-object interaction]({{ '/research/human_object_interaction/' | relative_url }}): reconstructing bodies, articulated hands, and the objects they hold
+- [3D/4D scene geometry and motion]({{ '/research/scene_reconstruction/' | relative_url }}): reconstructing scenes and tracking objects from everyday videos and diverse cameras
+- [Image, panorama, and 3D generation]({{ '/research/generative_models/' | relative_url }}): creating and editing visual content with diffusion and flow models
+- [Trustworthy generative AI]({{ '/research/trustworthy_generative_ai/' | relative_url }}): watermarking, concept erasure, and detection of AI-generated content
+- [Learning from model weights]({{ '/research/learning_from_model_weights/' | relative_url }}): treating trained neural networks as data to understand what they have learned
 
-We are passionate about pushing the boundaries of technology to advance the next generation of multimedia innovations. If you're looking to make an impact in these exciting fields, we invite you to explore opportunities with us 🔥.
+We welcome students who want to work on these problems. See our [contact page]({{ '/contact/' | relative_url }}) for open positions and how to apply.
 
-We prioritize **teamwork** to achieve more and make greater impact. Collaborative efforts among researchers with diverse expertise and perspectives can lead to breakthroughs that individual efforts might not achieve alone. PI highly encourages a supportive environment for sharing ideas, receiving constructive feedback, and refining methodologies. We seek people who can engage positively with team members and are eager to participate actively in discussions and collaborations. 🤝
+We work as a team: we share ideas early, give each other constructive feedback, and collaborate across projects.

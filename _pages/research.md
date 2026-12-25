@@ -5,11 +5,14 @@ permalink: /research/
 # description: Research interests of MMAI Lab.
 nav: true
 nav_order: 2
-# display_categories: [research]
+display_categories: [current research, earlier work]
 horizontal: true
 ---
 
 <!-- pages/research.md -->
+
+We study how machines perceive, reconstruct, and generate the visual world. Our current work covers five areas, from reconstructing people and scenes in 3D to building generative models that can be trusted.
+
 <div class="research">
 {% if site.enable_project_categories and page.display_categories %}
   <!-- Display categorized research -->

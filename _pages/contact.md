@@ -7,9 +7,9 @@ nav: true
 nav_order: 10
 ---
 
-We are looking for self-motivated students interested in research on 2D/3D computer vision, computer graphics, image generation & editing, and multimedia signal processing. We are hiring:
+We are looking for self-motivated students interested in 3D/4D human-object interaction, 3D/4D scene geometry and motion, image and 3D generation, trustworthy generative AI, or learning from model weights. See our [research page]({{ '/research/' | relative_url }}) for details. We are hiring:
 
-- Undergradute student interns
+- Undergraduate student interns
 - Master's students
 - Ph.D. students
 
@@ -23,10 +23,10 @@ If you are interested, please contact Prof. Jongyoo Kim:
 - **Office**: C625, Engineering Hall III
 
 <div class="row mt-3">
-    <div class="col-2 mt-3 mt-md-0">
+    <div class="col-auto mt-3 mt-md-0">
         <img src="/assets/img/icon_256.png" height=100>
     </div>
-    <div class="col-6 mt-3 mt-md-0">
+    <div class="col-auto mt-3 mt-md-0">
         <img src="/assets/img/yonsei_kor_eng.png" height=100>
     </div>
 </div>
