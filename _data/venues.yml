@@ -32,6 +32,9 @@
   color: "var(--lab-venue-conference)"
 
 # Journals
+"EAAI":
+  color: "var(--lab-venue-journal)"
+
 "JSTSP":
   color: "var(--lab-venue-journal)"
 
