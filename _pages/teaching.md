@@ -29,7 +29,7 @@ This course covers the fundamental mathematical theories of digital signal proce
 
 ##### **Deep Learning Lab** `EEE4423`
 
-This is a laboratory course in which students practice deep learning through hands-on implementation.
+This laboratory course teaches students to implement modern deep learning models in PyTorch. Starting with basic operators and CNN architectures such as VGG and ResNet, students work on super-resolution, semantic segmentation, object detection, and style transfer, and then move on to RNNs, GANs, image translation, and network quantization. They also learn to read research papers and implement the methods they describe.
 
 <br/>
 
@@ -44,21 +44,3 @@ This course explores the principles of 3D computer vision, from classical projec
 ##### **Generative Artificial Intelligence for Multimedia** `EEE8322`
 
 This course explores the theory and applications of deep generative models. It covers variational autoencoders (VAEs), generative adversarial networks (GANs), autoregressive models, and normalizing flows, with particular attention to diffusion models, flow matching, and recent multimodal generative models.
-
-<br/>
-
----
-
-#### <span style="color:#d0d0d0">Team teaching and introductory lectures</span>
-
-##### **Introduction to Artificial Intelligence** `GEV6101`
-
-An introductory lecture for students in the Graduate School of Engineering.
-
-##### **Interdisciplinary AI Engineering** `ENG3406`
-
-A team-taught course for undergraduate students.
-
-##### **3D Multimodal Image Generation and Evaluation** `ENG6801`
-
-A team-taught course for graduate students.
