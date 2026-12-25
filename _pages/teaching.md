@@ -44,3 +44,13 @@ This course explores the principles of 3D computer vision, from classical projec
 ##### **Generative Artificial Intelligence for Multimedia** `EEE8322`
 
 This course explores the theory and applications of deep generative models. It covers variational autoencoders (VAEs), generative adversarial networks (GANs), autoregressive models, and normalizing flows, with particular attention to diffusion models, flow matching, and recent multimodal generative models.
+
+<br/>
+
+---
+
+#### <span style="color:#d0d0d0">Student club</span>
+
+##### **[InnovAI](https://innovai.yonsei.ac.kr/)**
+
+Prof. Jongyoo Kim is the faculty advisor of InnovAI, an AI student club in the College of Engineering at Yonsei University. Its members study topics such as LLMs, computer vision, and robotics.
