@@ -22,6 +22,8 @@ If you are interested, please contact Prof. Jongyoo Kim:
 - **Email**: jy.kim[at]yonsei.ac.kr
 - **Office**: C625, Engineering Hall III
 
+Prof. Kim is also the faculty advisor of [InnovAI](https://innovai.yonsei.ac.kr/), an AI student club in the College of Engineering. Visit the club's website to learn more about its activities.
+
 <p>
   <img src="/assets/img/icon_256.png" height="100" alt="MMAI Lab">
   &emsp;
