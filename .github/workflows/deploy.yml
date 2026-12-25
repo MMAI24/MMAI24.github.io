@@ -52,6 +52,11 @@ on:
 permissions:
   contents: write
 
+# Only the newest commit of a branch may deploy, so that a slow older run cannot overwrite it.
+concurrency:
+  group: deploy-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   deploy:
     # available images: https://github.com/actions/runner-images#available-images
