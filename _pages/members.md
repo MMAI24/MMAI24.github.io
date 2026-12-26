@@ -1,6 +1,6 @@
 ---
 layout: page
-title: members
+title: Members
 permalink: /members/
 nav: true
 nav_order: 7

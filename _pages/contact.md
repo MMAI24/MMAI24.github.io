@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /contact/
-title: contact
+title: Contact
 # description: We are hiring.
 nav: true
 nav_order: 10

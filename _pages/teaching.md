@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /teaching/
-title: teaching
+title: Teaching
 # description: Materials for courses you taught. Replace this text with your description.
 nav: true
 nav_order: 9
@@ -9,7 +9,7 @@ nav_order: 9
 
 ---
 
-#### <span style="color:#d0d0d0">Undergraduate courses</span>
+#### <span style="color:var(--global-text-color-light)">Undergraduate courses</span>
 
 ##### **Data Structures and Algorithms** `EEE2020`
 
@@ -35,7 +35,7 @@ This laboratory course teaches students to implement modern deep learning models
 
 ---
 
-#### <span style="color:#d0d0d0">Graduate courses</span>
+#### <span style="color:var(--global-text-color-light)">Graduate courses</span>
 
 ##### **Neural 3D Vision** `EEE6342`
 
@@ -49,7 +49,7 @@ This course explores the theory and applications of deep generative models. It c
 
 ---
 
-#### <span style="color:#d0d0d0">Student club</span>
+#### <span style="color:var(--global-text-color-light)">Student club</span>
 
 ##### **[InnovAI](https://innovai.yonsei.ac.kr/)**
 

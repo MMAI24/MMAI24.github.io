@@ -1,6 +1,6 @@
 ---
 layout: page
-title: research
+title: Research
 permalink: /research/
 # description: Research interests of MMAI Lab.
 nav: true

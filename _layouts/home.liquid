@@ -1,0 +1,58 @@
+---
+layout: default
+---
+<div class="home">
+  <section class="home-hero">
+    <div class="home-hero-text">
+      <h1>{{ page.headline }}</h1>
+      {{ content }}
+      <div class="home-actions">
+        <a class="home-button home-button-solid" href="{{ '/research/' | relative_url }}">Explore research</a>
+        <a class="home-button" href="{{ '/publications/' | relative_url }}">Publications</a>
+      </div>
+    </div>
+    <div class="home-hero-images">
+      {% for item in page.hero_images %}
+        <a href="{{ item.url }}">
+          {% include figure.liquid path=item.image alt=item.alt loading="eager" sizes="(min-width: 992px) 600px, 95vw" %}
+          <span>{{ item.label }}</span>
+        </a>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="home-section">
+    <div class="home-section-head">
+      <h2>Selected publications</h2>
+      <a href="{{ '/publications/' | relative_url }}">All publications</a>
+    </div>
+    <div class="home-papers">
+      {% bibliography --group_by year --template bib_card --query @*[selected=true]* %}
+    </div>
+  </section>
+
+  <section class="home-section home-band">
+    <div class="home-section-head">
+      <h2>Research areas</h2>
+      <a href="{{ '/research/' | relative_url }}">All research</a>
+    </div>
+    <div class="home-areas">
+      {% assign areas = site.research | where: 'category', 'current research' | sort: 'importance' %}
+      {% for area in areas %}
+        <a href="{{ area.url | relative_url }}">
+          {% include figure.liquid path=area.img alt="" sizes="(min-width: 992px) 220px, 50vw" %}
+          <h3>{{ area.title }}</h3>
+          <p>{{ area.description }}</p>
+        </a>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="home-section home-news">
+    <div class="home-section-head">
+      <h2>News</h2>
+      <a href="{{ '/news/' | relative_url }}">All news</a>
+    </div>
+    {% include news.liquid limit=true %}
+  </section>
+</div>
