@@ -15,7 +15,8 @@ footer_text: >
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
 keywords: jekyll, jekyll-theme, academic-website, portfolio-website # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
-icon: icon_128.png # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
+icon: icon.svg # tab icon: transparent, and switches colors with the light or dark browser theme (/favicon.ico is the fallback)
+apple_touch_icon: icon_128.png # iOS home screen icon: keeps its white background, because iOS fills transparency with black
 
 url: https://mmai.yonsei.ac.kr/ # the base hostname & protocol for your site
 baseurl: # the subpath of your site, e.g. /blog/. Leave blank for root
