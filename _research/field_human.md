@@ -2,7 +2,7 @@
 layout: page
 title: 3D Human Vision & Graphics
 description: 3D human pose estimation and tracking, NeRF-based novel view and pose rendering of humans
-img: /assets/img/research/area_human.png
+img: /assets/img/research/area_human.jpg
 importance: 8
 category: earlier work
 related_publications: false

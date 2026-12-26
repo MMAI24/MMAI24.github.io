@@ -5,30 +5,24 @@ layout: default
   <section class="home-hero">
     <div class="home-hero-text">
       <h1>{{ page.headline }}</h1>
-      {{ content }}
+      {{ page.lead | markdownify }}
+      <dl class="home-facts">
+        <dt>Principal Investigator</dt>
+        <dd>Prof. <a href="{{ '/cv/' | relative_url }}">Jongyoo Kim</a></dd>
+        <dt>Team</dt>
+        <dd><a href="{{ '/members/' | relative_url }}">Meet our members</a></dd>
+      </dl>
       <div class="home-actions">
         <a class="home-button home-button-solid" href="{{ '/research/' | relative_url }}">Explore research</a>
         <a class="home-button" href="{{ '/publications/' | relative_url }}">Publications</a>
       </div>
     </div>
-    <div class="home-hero-images">
-      {% for item in page.hero_images %}
-        <a href="{{ item.url }}">
-          {% include figure.liquid path=item.image alt=item.alt loading="eager" sizes="(min-width: 992px) 600px, 95vw" %}
-          <span>{{ item.label }}</span>
-        </a>
-      {% endfor %}
-    </div>
+    {% include home_gallery.liquid items=page.gallery %}
   </section>
 
-  <section class="home-section">
-    <div class="home-section-head">
-      <h2>Selected publications</h2>
-      <a href="{{ '/publications/' | relative_url }}">All publications</a>
-    </div>
-    <div class="home-papers">
-      {% bibliography --group_by year --template bib_card --query @*[selected=true]* %}
-    </div>
+  <section class="home-section home-about">
+    <h2>About the lab</h2>
+    <div>{{ content }}</div>
   </section>
 
   <section class="home-section home-band">
@@ -40,11 +34,16 @@ layout: default
       {% assign areas = site.research | where: 'category', 'current research' | sort: 'importance' %}
       {% for area in areas %}
         <a href="{{ area.url | relative_url }}">
-          {% include figure.liquid path=area.img alt="" sizes="(min-width: 992px) 220px, 50vw" %}
+          {% include figure.liquid path=area.img alt="" sizes="160px" %}
           <h3>{{ area.title }}</h3>
-          <p>{{ area.description }}</p>
+          <p>{{ area.summary | default: area.description }}</p>
         </a>
       {% endfor %}
+      <a href="{{ '/research/' | relative_url }}">
+        {% include figure.liquid path='assets/img/research/area_perceptual.jpg' alt="" sizes="160px" %}
+        <h3>Earlier Work</h3>
+        <p>Multimedia generation and editing, face and human vision, 3D texture generation, and perceptual image processing.</p>
+      </a>
     </div>
   </section>
 

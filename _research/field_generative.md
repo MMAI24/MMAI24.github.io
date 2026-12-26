@@ -2,7 +2,7 @@
 layout: page
 title: Multimedia Generation & Editing
 description: Computer vision algorithms using generative models
-img: /assets/img/research/area_editing.png
+img: /assets/img/research/area_editing.jpg
 importance: 6
 category: earlier work
 related_publications: true

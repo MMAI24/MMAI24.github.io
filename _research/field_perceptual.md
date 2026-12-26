@@ -2,7 +2,7 @@
 layout: page
 title: Perceptual Image Processing
 description: Image & video quality assessment, AR/VR QoE assessment
-img: /assets/img/research/area_perceptual.png
+img: /assets/img/research/area_perceptual.jpg
 importance: 10
 category: earlier work
 related_publications: true

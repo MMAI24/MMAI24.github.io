@@ -2,7 +2,8 @@
 layout: page
 title: 3D/4D Human-Object Interaction
 description: Reconstructing bodies, articulated hands, and the objects they hold from a single image or video
-img: /assets/img/research/area_interaction.png
+summary: "Reconstructing bodies, articulated hands, and the objects they hold from an ordinary image or video. We focus on contact, where a hand and an object hide each other and small errors leave fingers floating above a surface or cutting through it."
+img: /assets/img/research/area_interaction.jpg
 importance: 1
 category: current research
 related_publications: true

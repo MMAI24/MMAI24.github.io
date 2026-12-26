@@ -2,7 +2,8 @@
 layout: page
 title: Image, Panorama & 3D Generation
 description: Creating and editing images, 360° panoramas, and 3D assets with diffusion and flow models
-img: /assets/img/research/area_generative.png
+summary: "Creating and editing visual content with diffusion and flow models. We adapt large pretrained models to outputs they were not designed for, such as 360° panoramas and 3D assets, without losing what they already do well."
+img: /assets/img/research/area_generative.jpg
 importance: 3
 category: current research
 related_publications: true

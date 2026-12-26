@@ -2,7 +2,8 @@
 layout: page
 title: 3D/4D Scene Geometry & Motion
 description: Reconstructing scenes and tracking objects from everyday videos and diverse cameras
-img: /assets/img/research/area_scene.png
+summary: "Reconstructing scenes and tracking objects from everyday videos and diverse cameras. Our methods handle footage where the camera and the objects move at the same time, as well as fisheye and 360° images."
+img: /assets/img/research/area_scene.jpg
 importance: 2
 category: current research
 related_publications: true

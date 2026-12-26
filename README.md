@@ -4,20 +4,19 @@ Source of the [Multimedia AI Lab](https://mmai.yonsei.ac.kr/) website at Yonsei 
 
 ## Where things are
 
-| What                                                           | Where                                                                                                                     |
-| -------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
-| Pages                                                          | `_pages/`                                                                                                                 |
-| Members                                                        | `_members/`, photos in `assets/img/members/`                                                                              |
-| Research areas                                                 | `_research/`, images in `assets/img/research/`                                                                            |
-| News                                                           | `_news/`                                                                                                                  |
-| Publications                                                   | `_bibliography/papers.bib`                                                                                                |
-| CV                                                             | `_data/cv.yml`                                                                                                            |
-| Social links                                                   | `_data/socials.yml`                                                                                                       |
-| Site settings                                                  | `_config.yml`                                                                                                             |
-| Home page                                                      | text and large figures in `_pages/about.md`, layout in `_layouts/home.liquid`, style in `_sass/_home.scss`                |
-| Papers on the home page                                        | entries with `selected = {true}` in `_bibliography/papers.bib`                                                            |
-| Lab colors, fonts, background, navigation bar and footer style | `_sass/_lab.scss`                                                                                                         |
-| Changed theme files                                            | `_includes/header.liquid` (logo, menu), `_includes/footer.liquid` (lab footer), `assets/css/main.scss` (loads our styles) |
+| What                                                           | Where                                                                                                                                                   |
+| -------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Pages                                                          | `_pages/`                                                                                                                                               |
+| Members                                                        | `_members/`, photos in `assets/img/members/`                                                                                                            |
+| Research areas                                                 | `_research/`, images in `assets/img/research/`                                                                                                          |
+| News                                                           | `_news/`                                                                                                                                                |
+| Publications                                                   | `_bibliography/papers.bib`                                                                                                                              |
+| CV                                                             | `_data/cv.yml`                                                                                                                                          |
+| Social links                                                   | `_data/socials.yml`                                                                                                                                     |
+| Site settings                                                  | `_config.yml`                                                                                                                                           |
+| Home page                                                      | text and scrolling figures (`gallery`: images, GIFs, or MP4 videos) in `_pages/about.md`, layout in `_layouts/home.liquid`, style in `_sass/_home.scss` |
+| Lab colors, fonts, background, navigation bar and footer style | `_sass/_lab.scss`                                                                                                                                       |
+| Changed theme files                                            | `_includes/header.liquid` (logo, menu), `_includes/footer.liquid` (lab footer), `assets/css/main.scss` (loads our styles)                               |
 
 Everything else in the theme (layouts, scripts, styles) comes from the `al_*` gems pinned in `Gemfile`. A file in this repository with the same path as a theme file replaces it, so prefer the standard theme style and add such files only when needed. They are tracked in `.al-folio-overrides.yml`.
 

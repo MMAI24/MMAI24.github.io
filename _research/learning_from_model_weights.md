@@ -2,7 +2,8 @@
 layout: page
 title: Learning from Model Weights
 description: Treating trained neural networks as data to understand what they have learned
-img: /assets/img/research/area_weights.png
+summary: "Treating trained neural networks as data to understand what they have learned. Given only a model's weights, what can we tell about it?"
+img: /assets/img/research/area_weights.jpg
 importance: 5
 category: current research
 related_publications: true
