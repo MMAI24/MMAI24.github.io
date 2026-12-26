@@ -10,7 +10,7 @@ nav_order: 10
 <div class="contact-columns">
 <div markdown="1">
 
-We are looking for self-motivated students interested in 3D/4D human-object interaction, 3D/4D scene geometry and motion, image and 3D generation, trustworthy generative AI, or learning from model weights. See our [research page]({{ '/research/' | relative_url }}) for details. We are hiring:
+We are looking for self-motivated students interested in 3D/4D human-object interaction, 3D/4D scene geometry and motion, image and 3D generation, trustworthy generative AI, learning from model weights, or vision-language-action models. See our [research page]({{ '/research/' | relative_url }}) for details. We are hiring:
 
 - Undergraduate student interns
 - Master's students

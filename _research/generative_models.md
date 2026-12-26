@@ -30,4 +30,4 @@ We develop generative models that are controllable and that respect the geometry
 
 **Scaled Momentum Guidance** improves how closely flow models follow a prompt. It needs no additional training and adds no extra computation {% cite baekScaledMomentumGuidance2025 %}.
 
-For how we protect and verify generated content, see [Trustworthy Generative AI]({{ '/research/trustworthy_generative_ai/' | relative_url }}). For background, see our overview of [diffusion- and flow-based generation]({{ '/research/field_diffusion/' | relative_url }}).
+For how we protect and verify generated content, see [Trustworthy Generative AI]({{ '/research/trustworthy_generative_ai/' | relative_url }}).
