@@ -1,0 +1,46 @@
+---
+layout: default
+---
+<div class="home">
+  <section class="home-hero">
+    <div class="home-hero-text">
+      <h1>{{ page.headline }}</h1>
+      {{ page.lead | markdownify }}
+      <dl class="home-facts">
+        <dt>Principal Investigator</dt>
+        <dd>Prof. <a href="{{ '/cv/' | relative_url }}">Jongyoo Kim</a></dd>
+        <dt>Team</dt>
+        <dd><a href="{{ '/members/' | relative_url }}">Meet our members</a></dd>
+      </dl>
+      <div class="home-actions">
+        <a class="home-button home-button-solid" href="{{ '/research/' | relative_url }}">Explore research</a>
+        <a class="home-button" href="{{ '/publications/' | relative_url }}">Publications</a>
+      </div>
+    </div>
+    {% include home_gallery.liquid items=page.gallery %}
+  </section>
+
+  <section class="home-section home-about">
+    <div>
+      <h2>About the lab</h2>
+      {% include lab_logo.liquid %}
+    </div>
+    <div>{{ content }}</div>
+  </section>
+
+  <section class="home-section home-band">
+    <div class="home-section-head">
+      <h2>Research areas</h2>
+      <a href="{{ '/research/' | relative_url }}">All research</a>
+    </div>
+    {% include research_areas.liquid category='current research' %}
+  </section>
+
+  <section class="home-section home-news">
+    <div class="home-section-head">
+      <h2>News</h2>
+      <a href="{{ '/news/' | relative_url }}">All news</a>
+    </div>
+    {% include news.liquid limit=true %}
+  </section>
+</div>

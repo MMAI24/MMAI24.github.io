@@ -1,0 +1,47 @@
+{% comment %} Two columns of figures that scroll by themselves. Each column holds its figures twice so the loop has no visible end. {% endcomment %}
+<div class="home-gallery" id="home-gallery">
+  <div class="home-gallery-window">
+    {% for column in (0..1) %}
+      <div class="home-gallery-track">
+        {% for copy in (0..1) %}
+          {% for item in include.items %}
+            {% assign item_column = forloop.index0 | modulo: 2 %}
+            {% if item_column == column %}
+              {% assign ext = item.file | split: '.' | last %}
+              <a
+                href="{% if item.url contains '://' %}{{ item.url }}{% else %}{{ item.url | relative_url }}{% endif %}"
+                {% if copy == 1 %}
+                  aria-hidden="true" tabindex="-1"
+                {% endif %}
+              >
+                {% if ext == 'mp4' %}
+                  <video src="{{ item.file | relative_url }}" aria-label="{{ item.alt }}" autoplay muted loop playsinline></video>
+                {% elsif ext == 'gif' %}
+                  <img src="{{ item.file | relative_url }}" alt="{{ item.alt }}">
+                {% else %}
+                  {% include figure.liquid path=item.file alt=item.alt loading="eager" sizes="(min-width: 992px) 300px, 240px" %}
+                {% endif %}
+                <span>{{ item.label }}</span>
+              </a>
+            {% endif %}
+          {% endfor %}
+        {% endfor %}
+      </div>
+    {% endfor %}
+  </div>
+  <button type="button" class="home-gallery-toggle" aria-pressed="false">Pause</button>
+</div>
+<script>
+  (function () {
+    const gallery = document.getElementById('home-gallery');
+    const button = gallery.querySelector('button');
+    function setPaused(paused) {
+      gallery.classList.toggle('is-paused', paused);
+      button.setAttribute('aria-pressed', paused);
+      button.textContent = paused ? 'Play' : 'Pause';
+      gallery.querySelectorAll('video').forEach((video) => (paused ? video.pause() : video.play().catch(() => {})));
+    }
+    button.addEventListener('click', () => setPaused(!gallery.classList.contains('is-paused')));
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) setPaused(true);
+  })();
+</script>

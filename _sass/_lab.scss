@@ -1,5 +1,5 @@
-// MMAI Lab brand colors and navigation bar logo.
-// Everything else follows the standard al-folio style.
+// MMAI Lab brand colors, fonts, background, navigation bar, footer and publication list.
+// The home page has its own file, _home.scss. Everything else follows the al-folio style.
 
 :root {
   --global-theme-color: #0e7c86;
@@ -10,6 +10,18 @@
   --lab-logo-ink: #111c2e;
   --lab-logo-accent: #0e7c86;
   --lab-logo-tint: #7ab7bc;
+  --global-text-color: #111c2e;
+  --global-text-color-light: #4c5a6b;
+  --global-divider-color: #d3dde2;
+  --lab-heading-font: Outfit, "Avenir Next", sans-serif;
+  --lab-band-color: #f2f7f8;
+  --lab-tint-left: #cfe0f5;
+  --lab-tint-right: #b9e4dd;
+  --lab-tint-base: #eaf4f6;
+  --lab-navbar-color: rgba(255, 255, 255, 0.6);
+  --lab-button-color: #111c2e;
+  --lab-button-text: #ffffff;
+  --lab-footer-color: #0f1b2d;
 }
 
 html[data-theme="dark"] {
@@ -21,6 +33,19 @@ html[data-theme="dark"] {
   --lab-logo-ink: #edf2f5;
   --lab-logo-accent: #4db9bf;
   --lab-logo-tint: #377275;
+  --global-bg-color: #101a28;
+  --global-card-bg-color: #18263a;
+  --global-text-color: #e8eef2;
+  --global-text-color-light: #a9b8c5;
+  --global-divider-color: #2c3d50;
+  --lab-band-color: #152235;
+  --lab-tint-left: #1d3152;
+  --lab-tint-right: #14505a;
+  --lab-tint-base: #13202f;
+  --lab-navbar-color: rgba(16, 26, 40, 0.66);
+  --lab-button-color: #7fd6cf;
+  --lab-button-text: #0f1b2d;
+  --lab-footer-color: #0a121e;
 }
 
 .lab-logo-ink {
@@ -40,8 +65,409 @@ html[data-theme="dark"] {
   color: inherit;
 }
 
-.navbar-brand.symbol svg {
-  vertical-align: middle;
+body {
+  font-family: Inter, "Helvetica Neue", sans-serif;
+  font-weight: 400;
+  line-height: 1.6;
+  overflow-x: clip;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-image:
+    radial-gradient(900px 540px at 88% 0, var(--lab-tint-right), transparent 70%),
+    radial-gradient(820px 540px at 4% 0, var(--lab-tint-left), transparent 70%), linear-gradient(var(--lab-tint-base), var(--global-bg-color));
+  background-repeat: no-repeat;
+  background-size: 100% 560px;
+
+  h1,
+  h2 {
+    font-family: var(--lab-heading-font);
+    font-weight: 500;
+    letter-spacing: -0.015em;
+  }
+
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-weight: 600;
+  }
+}
+
+// Keep the footer at the bottom of the window on short pages.
+body > .container {
+  width: 100%;
+  margin-bottom: 5rem;
+}
+
+.post-header .post-title {
+  margin-top: 1.5rem;
+  font-size: clamp(2.25rem, 4vw, 3.25rem);
+}
+
+// Keep lines of running text readable on the wide page.
+.post > article > p,
+.post > article > ul,
+.post > article > ol,
+.post .clearfix > p {
+  max-width: 46rem;
+}
+
+// Research pages
+.research-category {
+  margin: 3.5rem 0 1.75rem;
+}
+
+.research-areas {
+  display: grid;
+  gap: 2.25rem 3rem;
+
+  @media (min-width: 992px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  a {
+    display: grid;
+    grid-template-columns: clamp(84px, 24%, 136px) minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    gap: 0.4rem 1.4rem;
+
+    &:hover {
+      text-decoration: none;
+
+      h3 {
+        color: var(--global-theme-color);
+      }
+    }
+  }
+
+  figure {
+    margin: 0;
+    grid-row: 1 / 3;
+  }
+
+  h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    line-height: 1.35;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1;
+    border-radius: 16px;
+  }
+
+  p {
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.55;
+    color: var(--global-text-color-light);
+  }
+}
+
+.research-back {
+  display: inline-block;
+  margin-top: 1rem;
+  font-weight: 600;
+
+  &::before {
+    content: "\2190\00a0";
+  }
+
+  + .post-title {
+    margin-top: 0.5rem;
+  }
+}
+
+.research-page {
+  .post-description {
+    font-size: 1.1rem;
+    color: var(--global-text-color-light);
+  }
+
+  article {
+    h2 {
+      margin-top: 2.5rem;
+    }
+  }
+
+  > h2 {
+    margin: 3.5rem 0 1rem;
+  }
+}
+
+.research-hero {
+  margin: 2rem 0 2.5rem;
+
+  figure {
+    margin: 0;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 18px;
+    background-color: #ffffff;
+  }
+
+  p {
+    margin: 0.85rem 0 0;
+    font-size: 0.9rem;
+    color: var(--global-text-color-light);
+  }
+}
+
+// Navigation bar
+.navbar {
+  opacity: 1;
+  border-bottom-color: transparent;
+  background-color: var(--lab-navbar-color);
+  backdrop-filter: blur(16px) saturate(1.6);
+
+  .navbar-nav .nav-link {
+    text-transform: capitalize;
+  }
+
+  .navbar-menu-list {
+    align-items: center;
+    column-gap: 0.75rem;
+  }
+}
+
+.lab-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+
+  svg {
+    height: 38px;
+    width: auto;
+  }
+}
+
+.navbar .lab-join a {
+  display: inline-block;
+  padding: 0.55rem 1.15rem;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  white-space: nowrap;
+  color: var(--lab-button-text);
+  background-color: var(--lab-button-color);
+
+  &:hover {
+    opacity: 0.85;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 991.98px) {
+  .lab-brand span {
+    display: none;
+  }
+
+  .navbar .navbar-menu-list {
+    column-gap: 0;
+  }
+
+  .navbar .lab-join {
+    margin-left: 0.5rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .navbar {
+    background-color: var(--global-bg-color);
+
+    .lab-join {
+      margin: 0.5rem 0;
+    }
+
+    .nav-item.dropdown {
+      width: 100%;
+      text-align: center;
+    }
+
+    .dropdown-toggle {
+      width: 100%;
+      justify-content: center;
+    }
+  }
+}
+
+.lab-logo img {
+  width: 100%;
+  height: auto;
+}
+
+// Contact page: text beside the animated logo
+.contact-columns {
+  display: grid;
+  gap: 2.5rem 4rem;
+
+  .lab-logo {
+    width: 190px;
+  }
+
+  @media (min-width: 992px) {
+    grid-template-columns: minmax(0, 46rem) minmax(0, 1fr);
+    align-items: center;
+
+    .lab-logo {
+      width: min(100%, 290px);
+      justify-self: center;
+    }
+  }
+}
+
+// Footer
+.site-footer {
+  margin-top: auto;
+  padding: 4rem 0 2rem;
+  background-color: var(--lab-footer-color);
+
+  h2 {
+    margin-bottom: 0.75rem;
+    font-size: clamp(1.6rem, 3vw, 1.9rem);
+    color: #edf2f5;
+  }
+
+  p {
+    margin: 0;
+    color: #b4c3cf;
+  }
+
+  a:not(.site-footer-button) {
+    color: #b4c3cf;
+    text-decoration: underline;
+  }
+}
+
+.site-footer-join {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.75rem 3rem;
+  margin-bottom: 3rem;
+
+  > div {
+    flex: 1 1 26rem;
+    max-width: 56rem;
+  }
+}
+
+.site-footer-button {
+  padding: 0.85rem 1.6rem;
+  border-radius: 999px;
+  font-weight: 600;
+  color: #0f1b2d;
+  background-color: #7fd6cf;
+
+  &:hover {
+    color: #0f1b2d;
+    opacity: 0.85;
+  }
+}
+
+.site-footer-info {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 2rem;
+  font-size: 0.875rem;
+
+  .contact-icons {
+    display: flex;
+    gap: 1rem;
+    font-size: 1.5rem;
+  }
+}
+
+.site-footer-join + .site-footer-info {
+  padding-top: 1.5rem;
+  border-top: 1px solid #2c3d53;
+}
+
+// Publication list: large thumbnails, with the year beside its papers on the publications page
+.publications ol.bibliography > li {
+  padding: 1.75rem 0;
+  margin-bottom: 0;
+  border-top: 1px solid var(--global-divider-color);
+
+  > .row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem 2rem;
+    margin: 0;
+
+    > div {
+      flex: 1 1 20rem;
+      min-width: 0;
+      max-width: none;
+      padding: 0;
+    }
+
+    > .abbr {
+      flex: 0 0 220px;
+      margin: 0;
+    }
+  }
+
+  .abbr abbr.badge {
+    max-width: max-content;
+    padding: 0.3rem 0.65rem;
+    font-size: 0.8rem;
+  }
+
+  .preview {
+    border-radius: 12px !important;
+    box-shadow: none;
+    border: 1px solid var(--global-divider-color);
+  }
+
+  .title {
+    font-size: 1.15rem;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+
+  .links a.btn {
+    margin-top: 0.4rem;
+    padding: 0.25rem 0.85rem;
+    border-color: var(--global-divider-color);
+    border-radius: 999px;
+    font-size: 0.8rem;
+  }
+}
+
+@media (min-width: 992px) {
+  .publications-by-year {
+    display: grid;
+    grid-template-columns: 9rem minmax(0, 1fr);
+
+    > h2.bibliography {
+      margin: 0;
+      padding-top: 1.5rem;
+    }
+
+    > ol.bibliography {
+      margin-bottom: 2.5rem;
+    }
+  }
+}
+
+.publications-by-year > h2.bibliography {
+  border-top: 0;
+  text-align: left;
+  font-size: 2.1rem;
+  color: var(--global-text-color);
 }
 
 // al_folio_cv expects Bootstrap's list styles, which v1 no longer loads, and the

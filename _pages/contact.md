@@ -1,13 +1,16 @@
 ---
 layout: page
 permalink: /contact/
-title: contact
+title: Contact
 # description: We are hiring.
 nav: true
 nav_order: 10
 ---
 
-We are looking for self-motivated students interested in 3D/4D human-object interaction, 3D/4D scene geometry and motion, image and 3D generation, trustworthy generative AI, or learning from model weights. See our [research page]({{ '/research/' | relative_url }}) for details. We are hiring:
+<div class="contact-columns">
+<div markdown="1">
+
+We are looking for self-motivated students interested in 3D/4D human-object interaction, 3D/4D scene geometry and motion, image and 3D generation, trustworthy generative AI, learning from model weights, or vision-language-action models. See our [research page]({{ '/research/' | relative_url }}) for details. We are hiring:
 
 - Undergraduate student interns
 - Master's students
@@ -24,8 +27,10 @@ If you are interested, please contact Prof. Jongyoo Kim:
 
 Prof. Kim is also the faculty advisor of [InnovAI](https://innovai.yonsei.ac.kr/), an AI student club in the College of Engineering. Visit the club's website to learn more about its activities.
 
-<p>
-  <img src="/assets/img/icon_256.png" height="100" alt="MMAI Lab">
-  &emsp;
-  <img src="/assets/img/yonsei_kor_eng.png" height="100" alt="Yonsei University">
-</p>
+<img src="/assets/img/yonsei_kor_eng.png" height="100" alt="Yonsei University">
+
+</div>
+
+{% include lab_logo.liquid %}
+
+</div>

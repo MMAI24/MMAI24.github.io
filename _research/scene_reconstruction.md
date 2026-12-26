@@ -1,8 +1,14 @@
 ---
-layout: page
+layout: research
 title: 3D/4D Scene Geometry & Motion
 description: Reconstructing scenes and tracking objects from everyday videos and diverse cameras
-img: /assets/img/research/area_scene.png
+summary: "Reconstructing scenes and tracking objects from everyday videos and diverse cameras. Our methods handle footage where the camera and the objects move at the same time, as well as fisheye and 360° images."
+img: /assets/img/research/area_scene.jpg
+hero:
+  image: assets/img/research/hero/moca4d.jpg
+  alt: A teddy bear in a 3D bounding box, tracked over time while the bear and the camera both move
+  caption: "MoCA4D predicts camera motion and object motion alongside 3D bounding box tracks."
+  url: https://jeoncwcw.github.io/moca4d/
 importance: 2
 category: current research
 related_publications: true

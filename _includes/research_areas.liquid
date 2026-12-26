@@ -1,0 +1,11 @@
+{% comment %} Research areas of one category. {% endcomment %}
+<div class="research-areas">
+  {% assign areas = site.research | where: 'category', include.category | sort: 'importance' %}
+  {% for area in areas %}
+    <a href="{{ area.url | relative_url }}">
+      {% include figure.liquid path=area.img alt="" sizes="160px" %}
+      <h3>{{ area.title }}</h3>
+      <p>{{ area.summary | default: area.description }}</p>
+    </a>
+  {% endfor %}
+</div>

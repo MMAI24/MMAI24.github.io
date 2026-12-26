@@ -1,8 +1,9 @@
 ---
-layout: page
+layout: research
 title: Text-Guided 3D Texture Generation
 description: Generating photorealistic textures for 3D objects from text prompts
-img: /assets/img/research/area_texture.png
+summary: "Generating photorealistic textures for 3D objects from text prompts, with a focus on keeping them consistent across viewpoints."
+img: /assets/img/research/area_texture.jpg
 importance: 9
 category: earlier work
 related_publications: false

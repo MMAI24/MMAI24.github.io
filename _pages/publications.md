@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /publications/
-title: publications
+title: Publications
 # description: Journal and conference publications
 nav: true
 nav_order: 4
@@ -13,7 +13,7 @@ nav_order: 4
 
 {% include bib_search.liquid %}
 
-<div class="publications">
+<div class="publications publications-by-year">
 
 {% bibliography %}
 
