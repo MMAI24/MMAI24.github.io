@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: research
 title: Trustworthy Generative AI
 description: Watermarking, concept erasure, and detection of AI-generated content
 summary: "Watermarking, concept erasure, and detection of AI-generated content. We study how to make generative models safer to use and their outputs easier to trace."

@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: research
 title: Diffusion-/Flow-based Generation
 description: Modeling data distributions via diffusion processes and flow matching for efficient generative learning.
 img: /assets/research/image/generate.png

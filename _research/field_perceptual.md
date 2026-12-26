@@ -1,7 +1,8 @@
 ---
-layout: page
+layout: research
 title: Perceptual Image Processing
 description: Image & video quality assessment, AR/VR QoE assessment
+summary: "Predicting how people perceive the quality of images, videos, and AR/VR content, including some of the first deep neural networks for this task."
 img: /assets/img/research/area_perceptual.jpg
 importance: 10
 category: earlier work
@@ -25,7 +26,7 @@ The PI was among the first to apply deep neural networks to image quality assess
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/research/deep_iqa.png" title="example image" class="img-fluid" %}
+        {% include figure.liquid loading="eager" path="assets/img/research/deep_iqa.png" alt="Diagram of a deep network for image quality assessment" class="img-fluid" %}
     </div>
 </div>
 <div class="caption">

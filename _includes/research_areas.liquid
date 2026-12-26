@@ -1,0 +1,18 @@
+{% comment %} Research areas of one category. `earlier` adds a card that links to the earlier work. {% endcomment %}
+<div class="research-areas">
+  {% assign areas = site.research | where: 'category', include.category | sort: 'importance' %}
+  {% for area in areas %}
+    <a href="{{ area.url | relative_url }}">
+      {% include figure.liquid path=area.img alt="" sizes="160px" %}
+      <h3>{{ area.title }}</h3>
+      <p>{{ area.summary | default: area.description }}</p>
+    </a>
+  {% endfor %}
+  {% if include.earlier %}
+    <a href="{{ '/research/#earlier-work' | relative_url }}">
+      {% include figure.liquid path='assets/img/research/area_perceptual.jpg' alt="" sizes="160px" %}
+      <h3>Earlier Work</h3>
+      <p>Multimedia generation and editing, face and human vision, 3D texture generation, and perceptual image processing.</p>
+    </a>
+  {% endif %}
+</div>

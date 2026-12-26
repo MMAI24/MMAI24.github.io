@@ -1,0 +1,30 @@
+---
+layout: default
+---
+<div class="post research-page">
+  <header class="post-header">
+    <a class="research-back" href="{{ '/research/' | relative_url }}">Research</a>
+    <h1 class="post-title">{{ page.title }}</h1>
+    <p class="post-description">{{ page.description }}</p>
+  </header>
+
+  {% if page.hero %}
+    <div class="research-hero">
+      <a href="{{ page.hero.url }}">
+        {% include figure.liquid path=page.hero.image alt=page.hero.alt loading="eager" sizes="(min-width: 1200px) 1140px, 95vw" %}
+      </a>
+      <p>{{ page.hero.caption }}</p>
+    </div>
+  {% endif %}
+
+  <article>
+    {{ content }}
+  </article>
+
+  {% if page.related_publications %}
+    <h2>References</h2>
+    <div class="publications publications-by-year">
+      {% bibliography --cited_in_order %}
+    </div>
+  {% endif %}
+</div>

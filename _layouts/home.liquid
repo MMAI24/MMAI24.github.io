@@ -33,21 +33,7 @@ layout: default
       <h2>Research areas</h2>
       <a href="{{ '/research/' | relative_url }}">All research</a>
     </div>
-    <div class="home-areas">
-      {% assign areas = site.research | where: 'category', 'current research' | sort: 'importance' %}
-      {% for area in areas %}
-        <a href="{{ area.url | relative_url }}">
-          {% include figure.liquid path=area.img alt="" sizes="160px" %}
-          <h3>{{ area.title }}</h3>
-          <p>{{ area.summary | default: area.description }}</p>
-        </a>
-      {% endfor %}
-      <a href="{{ '/research/' | relative_url }}">
-        {% include figure.liquid path='assets/img/research/area_perceptual.jpg' alt="" sizes="160px" %}
-        <h3>Earlier Work</h3>
-        <p>Multimedia generation and editing, face and human vision, 3D texture generation, and perceptual image processing.</p>
-      </a>
-    </div>
+    {% include research_areas.liquid category='current research' earlier=true %}
   </section>
 
   <section class="home-section home-news">
