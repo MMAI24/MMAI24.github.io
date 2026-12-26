@@ -201,6 +201,31 @@ body > .container {
   }
 }
 
+.lab-logo img {
+  width: 100%;
+  height: auto;
+}
+
+// Contact page: text beside the animated logo
+.contact-columns {
+  display: grid;
+  gap: 2.5rem 4rem;
+
+  .lab-logo {
+    width: 190px;
+  }
+
+  @media (min-width: 992px) {
+    grid-template-columns: minmax(0, 46rem) minmax(0, 1fr);
+    align-items: center;
+
+    .lab-logo {
+      width: min(100%, 290px);
+      justify-self: center;
+    }
+  }
+}
+
 // Footer
 .site-footer {
   margin-top: auto;
