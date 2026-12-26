@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="76 76 872 872">
+  <style>
+    .a { fill: #111c2e; }
+    .b { fill: #0e7c86; }
+    .c { fill: #7ab7bc; }
+    @media (prefers-color-scheme: dark) {
+      .a { fill: #edf2f5; }
+      .b { fill: #4db9bf; }
+      .c { fill: #377276; }
+    }
+  </style>
+  <path class="a" d="M492.7 930.8L305.4 517.8L150.9 733.5Z M139.6 704.7L403.7 336L139.6 310.1Z"/>
+  <path class="b" d="M884.4 319.3L620.3 688L884.4 713.9Z M865.1 738.2L413.8 693.8L523.3 935.5Z"/>
+  <path class="c" d="M531.3 93.2L718.6 506.2L873.1 290.5Z M158.9 285.8L610.2 330.2L500.7 88.5Z"/>
+</svg>
